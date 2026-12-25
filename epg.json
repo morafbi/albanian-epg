@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-25T11:30:30+00:00",
-  "generated_at_unix": 1798198230,
+  "generated_at": "2026-12-25T18:34:37+00:00",
+  "generated_at_unix": 1798223677,
   "channels": [
     {
       "id": "3-plus",
@@ -4212,10 +4212,17 @@
         },
         {
           "start": 1798195800,
+          "end": 1798196400,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798196400,
           "end": 1798197060,
-          "title": "Schitt’s Creek",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/schitts-creek"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798197060,
@@ -4240,10 +4247,17 @@
         },
         {
           "start": 1798205100,
+          "end": 1798207200,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798207200,
           "end": 1798207860,
-          "title": "Duenos del Paraiso",
-          "year": null,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798207860,
@@ -4261,10 +4275,17 @@
         },
         {
           "start": 1798213800,
+          "end": 1798214400,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798214400,
           "end": 1798215060,
-          "title": "30 Rock",
-          "year": 2006,
-          "url": "https://ontv.al/epg/stinet/30-rock"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798215060,
