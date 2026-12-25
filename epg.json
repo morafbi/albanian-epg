@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-25T03:42:26+00:00",
-  "generated_at_unix": 1798170146,
+  "generated_at": "2026-12-25T11:30:30+00:00",
+  "generated_at_unix": 1798198230,
   "channels": [
     {
       "id": "3-plus",
@@ -106,14 +106,14 @@
           "end": 1798191600,
           "title": "S0E1 - Quererlo todo",
           "year": 2020,
-          "url": null
+          "url": "https://ontv.al/epg/3-plus/quererlo-todo"
         },
         {
           "start": 1798191600,
           "end": 1798194600,
           "title": "S0E2 - Quererlo todo",
           "year": 2020,
-          "url": null
+          "url": "https://ontv.al/epg/3-plus/quererlo-todo"
         },
         {
           "start": 1798194600,
@@ -383,13 +383,13 @@
         },
         {
           "start": 1798191000,
-          "end": 1798197900,
+          "end": 1798197960,
           "title": "The General’s Daughter",
           "year": 1999,
           "url": null
         },
         {
-          "start": 1798197900,
+          "start": 1798197960,
           "end": 1798203600,
           "title": "The Spirit of Christmas Station",
           "year": 2025,
@@ -1146,42 +1146,42 @@
         },
         {
           "start": 1798198200,
-          "end": 1798206000,
+          "end": 1798206180,
           "title": "The Uprising",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/the-uprising"
         },
         {
-          "start": 1798206000,
-          "end": 1798214400,
+          "start": 1798206180,
+          "end": 1798214520,
           "title": "Spider-Man: Brand New Day",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/spider-man-brand-new-day"
         },
         {
-          "start": 1798214400,
-          "end": 1798222200,
+          "start": 1798214520,
+          "end": 1798222380,
           "title": "Tenzing",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/tenzing"
         },
         {
-          "start": 1798222200,
-          "end": 1798228800,
+          "start": 1798222380,
+          "end": 1798228980,
           "title": "Animals",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/animals"
         },
         {
-          "start": 1798228800,
-          "end": 1798237200,
+          "start": 1798228980,
+          "end": 1798237320,
           "title": "Spider-Man: Brand New Day",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/spider-man-brand-new-day"
         },
         {
-          "start": 1798237200,
-          "end": 1798244700,
+          "start": 1798237320,
+          "end": 1798244880,
           "title": "The Uprising",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/the-uprising"
@@ -1810,13 +1810,6 @@
           "url": null
         },
         {
-          "start": 1798156020,
-          "end": 1798156800,
-          "title": "Promo & Publicitet",
-          "year": null,
-          "url": "https://ontv.al/epg/kino-3/promo-publicitet"
-        },
-        {
           "start": 1798156800,
           "end": 1798162800,
           "title": "Enemy Lines",
@@ -2111,13 +2104,6 @@
           "url": "https://ontv.al/epg/novelas/mujer-comprada"
         },
         {
-          "start": 1798153800,
-          "end": 1798156800,
-          "title": "S0E7 - Fati",
-          "year": 2023,
-          "url": "https://ontv.al/epg/novelas/fati"
-        },
-        {
           "start": 1798156800,
           "end": 1798159500,
           "title": "S0E161 - Italian Bride",
@@ -2353,14 +2339,14 @@
           "end": 1798182840,
           "title": "No One Will Save You",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/no-one-will-save-you"
         },
         {
           "start": 1798182840,
           "end": 1798189200,
           "title": "Inside",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/inside"
         },
         {
           "start": 1798189200,
@@ -2381,28 +2367,28 @@
           "end": 1798210260,
           "title": "Organ Trail",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/organ-trail"
         },
         {
           "start": 1798210260,
           "end": 1798219980,
           "title": "Jurassic World: Dominion",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/jurassic-world-dominion"
         },
         {
           "start": 1798219980,
           "end": 1798225800,
           "title": "Rosaline",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/rosaline"
         },
         {
           "start": 1798225800,
           "end": 1798232400,
           "title": "Marlowe",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/marlowe"
         },
         {
           "start": 1798232400,
@@ -2500,14 +2486,14 @@
           "end": 1798226040,
           "title": "No One Will Save You",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/no-one-will-save-you"
         },
         {
           "start": 1798226040,
           "end": 1798232400,
           "title": "Inside",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/inside"
         },
         {
           "start": 1798232400,
@@ -2612,14 +2598,14 @@
           "end": 1798226940,
           "title": "Shortcomings",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/shortcomings"
         },
         {
           "start": 1798226940,
           "end": 1798232400,
           "title": "The Minute You Wake up Dead",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/the-minute-you-wake-up-dead"
         },
         {
           "start": 1798232400,
@@ -2717,14 +2703,14 @@
           "end": 1798227180,
           "title": "On the Line",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/on-the-line"
         },
         {
           "start": 1798227180,
           "end": 1798232400,
           "title": "The Ledge",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/the-ledge"
         },
         {
           "start": 1798232400,
@@ -2753,13 +2739,6 @@
           "title": "The Ultimatum: Marry or Move On",
           "year": 2022,
           "url": "https://ontv.al/epg/prime-tv/the-ultimatum-marry-or-move-on"
-        },
-        {
-          "start": 1798156320,
-          "end": 1798156800,
-          "title": "Promo & Publicitet",
-          "year": null,
-          "url": "https://ontv.al/epg/prime-tv/promo-publicitet"
         },
         {
           "start": 1798156800,
@@ -3473,7 +3452,7 @@
           "end": 1798221300,
           "title": "Vacanze di Natale a Cortina",
           "year": 2011,
-          "url": null
+          "url": "https://ontv.al/epg/smile/vacanze-di-natale-a-cortina"
         },
         {
           "start": 1798221300,
@@ -3536,7 +3515,7 @@
           "end": 1798244100,
           "title": "Vacanze di Natale a Cortina",
           "year": 2011,
-          "url": null
+          "url": "https://ontv.al/epg/smile/vacanze-di-natale-a-cortina"
         }
       ]
     },
@@ -3551,13 +3530,6 @@
           "title": "The Huntsman: Winter’s War",
           "year": 2016,
           "url": "https://ontv.al/epg/star/the-huntsman-winters-war"
-        },
-        {
-          "start": 1798153800,
-          "end": 1798156800,
-          "title": "S3E12 - Tracker",
-          "year": 2025,
-          "url": "https://ontv.al/epg/star/tracker"
         },
         {
           "start": 1798156800,
@@ -3977,7 +3949,7 @@
           "end": 1798159500,
           "title": "The Last Samurai",
           "year": 2003,
-          "url": null
+          "url": "https://ontv.al/epg/star-movies/the-last-samurai"
         },
         {
           "start": 1798159500,
@@ -4129,16 +4101,16 @@
         {
           "start": 1798159200,
           "end": 1798161840,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Duenos del Paraiso",
+          "year": null,
+          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
         },
         {
           "start": 1798161840,
           "end": 1798164900,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Duenos del Paraiso",
+          "year": null,
+          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
         },
         {
           "start": 1798164900,
@@ -4191,17 +4163,24 @@
         },
         {
           "start": 1798181100,
+          "end": 1798182000,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798182000,
           "end": 1798183680,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798183680,
           "end": 1798186800,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Duenos del Paraiso",
+          "year": null,
+          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
         },
         {
           "start": 1798186800,
@@ -4233,13 +4212,13 @@
         },
         {
           "start": 1798195800,
-          "end": 1798197000,
+          "end": 1798197060,
           "title": "Schitt’s Creek",
           "year": 2015,
           "url": "https://ontv.al/epg/stinet/schitts-creek"
         },
         {
-          "start": 1798197000,
+          "start": 1798197060,
           "end": 1798198800,
           "title": "Schitt’s Creek",
           "year": 2015,
@@ -4261,17 +4240,17 @@
         },
         {
           "start": 1798205100,
-          "end": 1798207740,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "end": 1798207860,
+          "title": "Duenos del Paraiso",
+          "year": null,
+          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
         },
         {
-          "start": 1798207740,
+          "start": 1798207860,
           "end": 1798210800,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Duenos del Paraiso",
+          "year": null,
+          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
         },
         {
           "start": 1798210800,
@@ -4439,7 +4418,7 @@
           "end": 1798199100,
           "title": "Nata e parë e lirisë",
           "year": 1984,
-          "url": "https://ontv.al/epg/t-hd/nata-e-pare-e-lirise"
+          "url": null
         },
         {
           "start": 1798199100,
@@ -4509,7 +4488,7 @@
           "end": 1798242300,
           "title": "Nata e parë e lirisë",
           "year": 1984,
-          "url": "https://ontv.al/epg/t-hd/nata-e-pare-e-lirise"
+          "url": null
         }
       ]
     },
@@ -4908,14 +4887,14 @@
           "end": 1798228800,
           "title": "Nutcrackers",
           "year": 2024,
-          "url": null
+          "url": "https://ontv.al/epg/tring-comedy/nutcrackers"
         },
         {
           "start": 1798228800,
           "end": 1798235700,
           "title": "That’s My Boy",
           "year": 2012,
-          "url": null
+          "url": "https://ontv.al/epg/tring-comedy/thats-my-boy"
         },
         {
           "start": 1798235700,
@@ -4964,7 +4943,7 @@
           "end": 1798181400,
           "title": "A Bulldog for Christmas",
           "year": 2013,
-          "url": "https://ontv.al/epg/tring-family/a-bulldog-for-christmas"
+          "url": null
         },
         {
           "start": 1798181400,
@@ -5097,7 +5076,7 @@
           "end": 1798194600,
           "title": "Starship Troopers",
           "year": 1997,
-          "url": "https://ontv.al/epg/tring-fantasy/starship-troopers"
+          "url": null
         },
         {
           "start": 1798194600,
@@ -5370,7 +5349,7 @@
           "end": 1798200000,
           "title": "S0E1 - The Offer",
           "year": null,
-          "url": null
+          "url": "https://ontv.al/epg/tring-series/the-offer"
         },
         {
           "start": 1798200000,
@@ -5692,7 +5671,7 @@
           "end": 1798234800,
           "title": "Fall 2: Deadpoint",
           "year": 2026,
-          "url": null
+          "url": "https://ontv.al/epg/tring-super-hd/fall-2-deadpoint"
         },
         {
           "start": 1798234800,
