@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-26T23:28:09+00:00",
-  "generated_at_unix": 1798327689,
+  "generated_at": "2026-12-26T23:43:44+00:00",
+  "generated_at_unix": 1798328624,
   "channels": [
     {
       "id": "3-plus",
@@ -5686,6 +5686,216 @@
           "title": "S0E218 - The Tulip Age",
           "year": 2010,
           "url": "https://ontv.al/epg/turkish-stories/the-tulip-age"
+        }
+      ]
+    },
+    {
+      "id": "family-hd",
+      "name": "digialb20",
+      "url": "https://ontv.al/epg/family-hd",
+      "programmes": [
+        {
+          "start": 1798325100,
+          "end": 1798330800,
+          "title": "Muzzle: City of Wolves",
+          "year": 2025,
+          "url": null
+        },
+        {
+          "start": 1798330800,
+          "end": 1798336800,
+          "title": "The Menu",
+          "year": 2022,
+          "url": null
+        },
+        {
+          "start": 1798336800,
+          "end": 1798344300,
+          "title": "The Equalizer",
+          "year": 2014,
+          "url": null
+        },
+        {
+          "start": 1798344300,
+          "end": 1798349100,
+          "title": "Cloverfield",
+          "year": 2008,
+          "url": null
+        },
+        {
+          "start": 1798349100,
+          "end": 1798355100,
+          "title": "Wreck-It Ralph",
+          "year": 2012,
+          "url": null
+        },
+        {
+          "start": 1798355100,
+          "end": 1798361400,
+          "title": "Enchanted",
+          "year": 2007,
+          "url": null
+        },
+        {
+          "start": 1798361400,
+          "end": 1798368300,
+          "title": "Gone in 60 Seconds",
+          "year": 2000,
+          "url": null
+        },
+        {
+          "start": 1798368300,
+          "end": 1798375800,
+          "title": "Pirates of the Caribbean: Salazar’s Revenge",
+          "year": 2017,
+          "url": null
+        },
+        {
+          "start": 1798375800,
+          "end": 1798381800,
+          "title": "Up",
+          "year": 2009,
+          "url": null
+        },
+        {
+          "start": 1798381800,
+          "end": 1798387800,
+          "title": "Puss in Boots: The Last Wish",
+          "year": 2022,
+          "url": null
+        },
+        {
+          "start": 1798387800,
+          "end": 1798395600,
+          "title": "Spider-Man 2",
+          "year": 2004,
+          "url": null
+        },
+        {
+          "start": 1798395600,
+          "end": 1798401600,
+          "title": "The Addams Family",
+          "year": 1991,
+          "url": null
+        },
+        {
+          "start": 1798401600,
+          "end": 1798408200,
+          "title": "The Gardener",
+          "year": 2025,
+          "url": null
+        },
+        {
+          "start": 1798408200,
+          "end": 1798414800,
+          "title": "Red Sonja",
+          "year": 2025,
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "family-hd",
+      "name": "digitalb20",
+      "url": "https://ontv.al/epg/family-hd",
+      "programmes": [
+        {
+          "start": 1798325100,
+          "end": 1798330800,
+          "title": "Muzzle: City of Wolves",
+          "year": 2025,
+          "url": null
+        },
+        {
+          "start": 1798330800,
+          "end": 1798336800,
+          "title": "The Menu",
+          "year": 2022,
+          "url": null
+        },
+        {
+          "start": 1798336800,
+          "end": 1798344300,
+          "title": "The Equalizer",
+          "year": 2014,
+          "url": null
+        },
+        {
+          "start": 1798344300,
+          "end": 1798349100,
+          "title": "Cloverfield",
+          "year": 2008,
+          "url": null
+        },
+        {
+          "start": 1798349100,
+          "end": 1798355100,
+          "title": "Wreck-It Ralph",
+          "year": 2012,
+          "url": null
+        },
+        {
+          "start": 1798355100,
+          "end": 1798361400,
+          "title": "Enchanted",
+          "year": 2007,
+          "url": null
+        },
+        {
+          "start": 1798361400,
+          "end": 1798368300,
+          "title": "Gone in 60 Seconds",
+          "year": 2000,
+          "url": null
+        },
+        {
+          "start": 1798368300,
+          "end": 1798375800,
+          "title": "Pirates of the Caribbean: Salazar’s Revenge",
+          "year": 2017,
+          "url": null
+        },
+        {
+          "start": 1798375800,
+          "end": 1798381800,
+          "title": "Up",
+          "year": 2009,
+          "url": null
+        },
+        {
+          "start": 1798381800,
+          "end": 1798387800,
+          "title": "Puss in Boots: The Last Wish",
+          "year": 2022,
+          "url": null
+        },
+        {
+          "start": 1798387800,
+          "end": 1798395600,
+          "title": "Spider-Man 2",
+          "year": 2004,
+          "url": null
+        },
+        {
+          "start": 1798395600,
+          "end": 1798401600,
+          "title": "The Addams Family",
+          "year": 1991,
+          "url": null
+        },
+        {
+          "start": 1798401600,
+          "end": 1798408200,
+          "title": "The Gardener",
+          "year": 2025,
+          "url": null
+        },
+        {
+          "start": 1798408200,
+          "end": 1798414800,
+          "title": "Red Sonja",
+          "year": 2025,
+          "url": null
         }
       ]
     }
