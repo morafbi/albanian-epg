@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-26T18:05:02+00:00",
-  "generated_at_unix": 1798308302,
+  "generated_at": "2026-12-26T21:47:59+00:00",
+  "generated_at_unix": 1798321679,
   "channels": [
     {
       "id": "3-plus",
@@ -488,13 +488,13 @@
         },
         {
           "start": 1798302900,
-          "end": 1798308600,
+          "end": 1798308540,
           "title": "Detective Knight: Redemption",
           "year": 2022,
           "url": "https://ontv.al/epg/film-aksion/detective-knight-redemption"
         },
         {
-          "start": 1798308600,
+          "start": 1798308540,
           "end": 1798315200,
           "title": "The Ice Road",
           "year": 2021,
@@ -509,7 +509,7 @@
         },
         {
           "start": 1798323000,
-          "end": 1798330260,
+          "end": 1798330200,
           "title": "Die Hard 2",
           "year": 1990,
           "url": null
@@ -579,28 +579,28 @@
         },
         {
           "start": 1798299900,
-          "end": 1798308300,
+          "end": 1798308240,
           "title": "Society of the Snow",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798308300,
-          "end": 1798315200,
+          "start": 1798308240,
+          "end": 1798315140,
           "title": "They Call Me Trinity",
           "year": 1970,
           "url": null
         },
         {
-          "start": 1798315200,
-          "end": 1798323000,
+          "start": 1798315140,
+          "end": 1798322940,
           "title": "Shining Through",
           "year": 1992,
           "url": null
         },
         {
-          "start": 1798323000,
-          "end": 1798328460,
+          "start": 1798322940,
+          "end": 1798328400,
           "title": "Nowhere Boy",
           "year": 2009,
           "url": null
@@ -796,13 +796,13 @@
         },
         {
           "start": 1798302600,
-          "end": 1798308300,
+          "end": 1798308240,
           "title": "Inside Out 2",
           "year": 2024,
           "url": null
         },
         {
-          "start": 1798308300,
+          "start": 1798308240,
           "end": 1798315200,
           "title": "Office Romance",
           "year": 2026,
@@ -810,14 +810,14 @@
         },
         {
           "start": 1798315200,
-          "end": 1798321800,
+          "end": 1798321740,
           "title": "The Fantastic Four: First Steps",
           "year": 2025,
           "url": null
         },
         {
-          "start": 1798321800,
-          "end": 1798328100,
+          "start": 1798321740,
+          "end": 1798328040,
           "title": "How to Make a Killing",
           "year": 2026,
           "url": null
@@ -1048,27 +1048,27 @@
       "programmes": [
         {
           "start": 1798237320,
-          "end": 1798244880,
+          "end": 1798244700,
           "title": "The Uprising",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/the-uprising"
         },
         {
-          "start": 1798244880,
-          "end": 1798251180,
+          "start": 1798244700,
+          "end": 1798251000,
           "title": "A Dog’s Perfect Christmas",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/a-dogs-perfect-christmas"
         },
         {
-          "start": 1798251180,
-          "end": 1798258680,
+          "start": 1798251000,
+          "end": 1798258500,
           "title": "Tenzing",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/tenzing"
         },
         {
-          "start": 1798258680,
+          "start": 1798258500,
           "end": 1798264800,
           "title": "Animals",
           "year": 2026,
@@ -1125,13 +1125,13 @@
         },
         {
           "start": 1798315200,
-          "end": 1798323000,
+          "end": 1798322940,
           "title": "The Uprising",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/the-uprising"
         },
         {
-          "start": 1798323000,
+          "start": 1798322940,
           "end": 1798331400,
           "title": "Spider-Man: Brand New Day",
           "year": 2026,
@@ -2518,13 +2518,13 @@
         },
         {
           "start": 1798307340,
-          "end": 1798312560,
+          "end": 1798312500,
           "title": "Windfall",
           "year": 2022,
           "url": "https://ontv.al/epg/premiere-3/windfall"
         },
         {
-          "start": 1798312560,
+          "start": 1798312500,
           "end": 1798318800,
           "title": "Aporia",
           "year": 2023,
@@ -4324,13 +4324,13 @@
         },
         {
           "start": 1798306320,
-          "end": 1798308060,
+          "end": 1798308000,
           "title": "Kokrrat",
           "year": null,
           "url": "https://ontv.al/epg/t-hd/kokrrat"
         },
         {
-          "start": 1798308060,
+          "start": 1798308000,
           "end": 1798311540,
           "title": "Robert Ndrenika",
           "year": 2026,
