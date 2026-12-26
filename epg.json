@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-26T12:58:45+00:00",
-  "generated_at_unix": 1798289925,
+  "generated_at": "2026-12-26T18:05:02+00:00",
+  "generated_at_unix": 1798308302,
   "channels": [
     {
       "id": "3-plus",
@@ -509,7 +509,7 @@
         },
         {
           "start": 1798323000,
-          "end": 1798330200,
+          "end": 1798330260,
           "title": "Die Hard 2",
           "year": 1990,
           "url": null
@@ -600,7 +600,7 @@
         },
         {
           "start": 1798323000,
-          "end": 1798328400,
+          "end": 1798328460,
           "title": "Nowhere Boy",
           "year": 2009,
           "url": null
@@ -908,13 +908,13 @@
         },
         {
           "start": 1798304700,
-          "end": 1798310400,
+          "end": 1798310340,
           "title": "A Nice Girl Like You",
           "year": 2020,
           "url": null
         },
         {
-          "start": 1798310400,
+          "start": 1798310340,
           "end": 1798317000,
           "title": "Christmas in South Africa",
           "year": 2010,
@@ -1993,9 +1993,16 @@
         },
         {
           "start": 1798318800,
-          "end": 1798326000,
+          "end": 1798325940,
           "title": "Silent Zone",
           "year": 2025,
+          "url": null
+        },
+        {
+          "start": 1798325940,
+          "end": 1798331340,
+          "title": "Eye on Juliet",
+          "year": 2017,
           "url": null
         }
       ]
@@ -4317,20 +4324,20 @@
         },
         {
           "start": 1798306320,
-          "end": 1798308000,
+          "end": 1798308060,
           "title": "Kokrrat",
           "year": null,
           "url": "https://ontv.al/epg/t-hd/kokrrat"
         },
         {
-          "start": 1798308000,
-          "end": 1798311600,
+          "start": 1798308060,
+          "end": 1798311540,
           "title": "Robert Ndrenika",
           "year": 2026,
           "url": "https://ontv.al/epg/t-hd/robert-ndrenika"
         },
         {
-          "start": 1798311600,
+          "start": 1798311540,
           "end": 1798315200,
           "title": "Fëmijët e Ballkanit",
           "year": null,
@@ -4345,13 +4352,13 @@
         },
         {
           "start": 1798320300,
-          "end": 1798323600,
+          "end": 1798323540,
           "title": "They Were Four",
           "year": 1977,
           "url": null
         },
         {
-          "start": 1798323600,
+          "start": 1798323540,
           "end": 1798329000,
           "title": "Pylli i lirisë",
           "year": 1976,
