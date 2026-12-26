@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-25T23:26:14+00:00",
-  "generated_at_unix": 1798241174,
+  "generated_at": "2026-12-26T05:50:53+00:00",
+  "generated_at_unix": 1798264253,
   "channels": [
     {
       "id": "3-plus",
@@ -2013,13 +2013,6 @@
           "url": "https://ontv.al/epg/novelas/mujer-comprada"
         },
         {
-          "start": 1798240500,
-          "end": 1798243200,
-          "title": "S0E8 - Fati",
-          "year": 2023,
-          "url": "https://ontv.al/epg/novelas/fati"
-        },
-        {
           "start": 1798243200,
           "end": 1798245900,
           "title": "S0E162 - Italian Bride",
@@ -2283,35 +2276,35 @@
           "end": 1798293960,
           "title": "Shriver",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/shriver"
         },
         {
           "start": 1798293960,
           "end": 1798300620,
           "title": "Palm Trees and Power Lines",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/palm-trees-and-power-lines"
         },
         {
           "start": 1798300620,
           "end": 1798306800,
           "title": "Persuasion",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/persuasion"
         },
         {
           "start": 1798306800,
           "end": 1798311660,
           "title": "Who Invited Them",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/who-invited-them"
         },
         {
           "start": 1798311660,
           "end": 1798318800,
           "title": "Cat Person",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/cat-person"
         },
         {
           "start": 1798318800,
@@ -2402,14 +2395,14 @@
           "end": 1798312200,
           "title": "Rosaline",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/rosaline"
         },
         {
           "start": 1798312200,
           "end": 1798318800,
           "title": "Marlowe",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/marlowe"
         },
         {
           "start": 1798318800,
@@ -2521,14 +2514,14 @@
           "end": 1798312560,
           "title": "Windfall",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/windfall"
         },
         {
           "start": 1798312560,
           "end": 1798318800,
           "title": "Aporia",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/aporia"
         },
         {
           "start": 1798318800,
@@ -2633,14 +2626,14 @@
           "end": 1798313340,
           "title": "Shortcomings",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/shortcomings"
         },
         {
           "start": 1798313340,
           "end": 1798318800,
           "title": "The Minute You Wake up Dead",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/the-minute-you-wake-up-dead"
         },
         {
           "start": 1798318800,
@@ -2662,13 +2655,6 @@
           "title": "The Tonight Show Starring Jimmy Fallon",
           "year": 2014,
           "url": "https://ontv.al/epg/prime-tv/the-tonight-show-starring-jimmy-fallon"
-        },
-        {
-          "start": 1798242720,
-          "end": 1798243200,
-          "title": "Promo & Publicitet",
-          "year": null,
-          "url": "https://ontv.al/epg/prime-tv/promo-publicitet"
         },
         {
           "start": 1798243200,
@@ -3319,7 +3305,7 @@
           "end": 1798301100,
           "title": "Christmas Vacation ’91",
           "year": 1991,
-          "url": "https://ontv.al/epg/smile/christmas-vacation-91"
+          "url": null
         },
         {
           "start": 1798301100,
@@ -3844,7 +3830,7 @@
           "end": 1798240500,
           "title": "Wild Wild West",
           "year": 1999,
-          "url": null
+          "url": "https://ontv.al/epg/star-movies/wild-wild-west"
         },
         {
           "start": 1798240500,
@@ -3967,10 +3953,17 @@
         },
         {
           "start": 1798244700,
+          "end": 1798246800,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798246800,
           "end": 1798247280,
-          "title": "Duenos del Paraiso",
-          "year": null,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798247280,
@@ -4502,7 +4495,7 @@
           "end": 1798266600,
           "title": "The Court Jester",
           "year": 1955,
-          "url": "https://ontv.al/epg/tring-classics/the-court-jester"
+          "url": null
         },
         {
           "start": 1798266600,
@@ -4929,7 +4922,7 @@
           "end": 1798261200,
           "title": "Prodigy",
           "year": 2017,
-          "url": "https://ontv.al/epg/tring-fantasy/prodigy"
+          "url": null
         },
         {
           "start": 1798261200,
