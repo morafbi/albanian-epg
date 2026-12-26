@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import concurrent.futures
+import copy
 import html
 import json
 import re
@@ -20,6 +21,14 @@ BASE = "https://ontv.al"
 INDEX = f"{BASE}/epg/film-aksion"
 OUT = Path(__file__).resolve().parent / "epg.json"
 UA = "AlbanianEPGUpdater/1.0 (+https://github.com/morafbi/albanian-epg)"
+
+# Receiver service names that differ from the OnTV channel name/id.
+# The snapshot adds a duplicate entry under each alias (same id and
+# programmes), because clients match channels only by id or name.
+# e.g. a receiver may call Family HD "digialb20" / "digitalb20".
+ALIASES = {
+    "family-hd": ["digialb20", "digitalb20"],
+}
 
 class ChannelLinks(HTMLParser):
     def __init__(self):
@@ -176,6 +185,11 @@ def main() -> int:
         raise RuntimeError("Incomplete EPG refresh; preserving previous snapshot:\n" + "\n".join(errors))
 
     results.sort(key=lambda item: item["id"])
+    for channel in list(results):
+        for alias in ALIASES.get(channel["id"], []):
+            duplicate = copy.deepcopy(channel)
+            duplicate["name"] = alias
+            results.append(duplicate)
     generated = datetime.now(timezone.utc)
     snapshot = {
         "schema_version": 1,
