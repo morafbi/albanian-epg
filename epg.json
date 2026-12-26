@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-26T23:01:54+00:00",
-  "generated_at_unix": 1798326114,
+  "generated_at": "2026-12-26T23:04:47+00:00",
+  "generated_at_unix": 1798326287,
   "channels": [
     {
       "id": "3-plus",
@@ -445,21 +445,21 @@
       "url": "https://ontv.al/epg/film-aksion",
       "programmes": [
         {
-          "start": 1798323000,
-          "end": 1798330200,
+          "start": 1798322940,
+          "end": 1798330140,
           "title": "Die Hard 2",
           "year": 1990,
           "url": null
         },
         {
-          "start": 1798330200,
-          "end": 1798336200,
+          "start": 1798330140,
+          "end": 1798336140,
           "title": "Venom",
           "year": 2018,
           "url": null
         },
         {
-          "start": 1798336200,
+          "start": 1798336140,
           "end": 1798342140,
           "title": "The Old Way",
           "year": 2023,
@@ -558,27 +558,27 @@
       "programmes": [
         {
           "start": 1798322940,
-          "end": 1798328400,
+          "end": 1798328340,
           "title": "Nowhere Boy",
           "year": 2009,
           "url": null
         },
         {
-          "start": 1798328400,
-          "end": 1798335900,
+          "start": 1798328340,
+          "end": 1798335840,
           "title": "Evita",
           "year": 1996,
           "url": null
         },
         {
-          "start": 1798335900,
-          "end": 1798343700,
+          "start": 1798335840,
+          "end": 1798343640,
           "title": "Forgotten Love",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798343700,
+          "start": 1798343640,
           "end": 1798351200,
           "title": "Mank",
           "year": 2020,
@@ -768,13 +768,13 @@
         },
         {
           "start": 1798328040,
-          "end": 1798335000,
+          "end": 1798334940,
           "title": "Deadpool 2",
           "year": 2018,
           "url": null
         },
         {
-          "start": 1798335000,
+          "start": 1798334940,
           "end": 1798341840,
           "title": "There’s No Place Like Home",
           "year": 2018,
@@ -865,21 +865,21 @@
       "url": "https://ontv.al/epg/film-komedi",
       "programmes": [
         {
-          "start": 1798323300,
-          "end": 1798329600,
+          "start": 1798323240,
+          "end": 1798329540,
           "title": "The Comeback Trail",
           "year": 2020,
           "url": null
         },
         {
-          "start": 1798329600,
-          "end": 1798335900,
+          "start": 1798329540,
+          "end": 1798335840,
           "title": "The Pig Theory",
           "year": 2015,
           "url": null
         },
         {
-          "start": 1798335900,
+          "start": 1798335840,
           "end": 1798341300,
           "title": "Guns Up",
           "year": 2025,
@@ -4002,13 +4002,13 @@
         },
         {
           "start": 1798356600,
-          "end": 1798359240,
+          "end": 1798359360,
           "title": "Duenos del Paraiso",
           "year": null,
           "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
         },
         {
-          "start": 1798359240,
+          "start": 1798359360,
           "end": 1798362600,
           "title": "Duenos del Paraiso",
           "year": null,
@@ -4044,13 +4044,13 @@
         },
         {
           "start": 1798375500,
-          "end": 1798377540,
+          "end": 1798377480,
           "title": "Only Murders in the Building",
           "year": 2021,
           "url": "https://ontv.al/epg/stinet/only-murders-in-the-building"
         },
         {
-          "start": 1798377540,
+          "start": 1798377480,
           "end": 1798380300,
           "title": "Only Murders in the Building",
           "year": 2021,
@@ -4058,13 +4058,13 @@
         },
         {
           "start": 1798380300,
-          "end": 1798382940,
+          "end": 1798382880,
           "title": "Duenos del Paraiso",
           "year": null,
           "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
         },
         {
-          "start": 1798382940,
+          "start": 1798382880,
           "end": 1798386300,
           "title": "Duenos del Paraiso",
           "year": null,
@@ -4093,13 +4093,13 @@
         },
         {
           "start": 1798395600,
-          "end": 1798396800,
+          "end": 1798396860,
           "title": "How I Met Your Mother",
           "year": 2005,
           "url": "https://ontv.al/epg/stinet/how-i-met-your-mother"
         },
         {
-          "start": 1798396800,
+          "start": 1798396860,
           "end": 1798398600,
           "title": "How I Met Your Mother",
           "year": 2005,
@@ -4148,42 +4148,42 @@
       "url": "https://ontv.al/epg/t-hd",
       "programmes": [
         {
-          "start": 1798323540,
-          "end": 1798329000,
+          "start": 1798323480,
+          "end": 1798328940,
           "title": "Pylli i lirisë",
           "year": 1976,
           "url": null
         },
         {
-          "start": 1798329000,
-          "end": 1798333800,
+          "start": 1798328940,
+          "end": 1798333740,
           "title": "The Students of my Class",
           "year": 1984,
           "url": "https://ontv.al/epg/t-hd/the-students-of-my-class"
         },
         {
-          "start": 1798333800,
-          "end": 1798337400,
+          "start": 1798333740,
+          "end": 1798337340,
           "title": "Estrada në ekran",
           "year": 1968,
           "url": "https://ontv.al/epg/t-hd/estrada-ne-ekran"
         },
         {
-          "start": 1798337400,
-          "end": 1798342200,
+          "start": 1798337340,
+          "end": 1798342140,
           "title": "Në kërkim të një monarku: Kompromisi i pamundur",
           "year": null,
           "url": "https://ontv.al/epg/t-hd/ne-kerkim-te-nje-monarku-kompromisi-i-pamundur"
         },
         {
-          "start": 1798342200,
-          "end": 1798343520,
+          "start": 1798342140,
+          "end": 1798343460,
           "title": "Kokrrat",
           "year": null,
           "url": "https://ontv.al/epg/t-hd/kokrrat"
         },
         {
-          "start": 1798343520,
+          "start": 1798343460,
           "end": 1798345140,
           "title": "Kokrrat",
           "year": null,
