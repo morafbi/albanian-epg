@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-27T16:51:56+00:00",
-  "generated_at_unix": 1798390316,
+  "generated_at": "2026-12-27T21:17:24+00:00",
+  "generated_at_unix": 1798406244,
   "channels": [
     {
       "id": "3-plus",
@@ -432,7 +432,7 @@
         },
         {
           "start": 1798408200,
-          "end": 1798414800,
+          "end": 1798414500,
           "title": "Red Sonja",
           "year": 2025,
           "url": null
@@ -621,42 +621,42 @@
         },
         {
           "start": 1798374600,
-          "end": 1798383000,
+          "end": 1798379700,
           "title": "The King",
           "year": 2019,
           "url": null
         },
         {
-          "start": 1798383000,
-          "end": 1798389840,
+          "start": 1798379700,
+          "end": 1798386600,
           "title": "Escape from Alcatraz",
           "year": 1979,
           "url": null
         },
         {
-          "start": 1798389840,
-          "end": 1798397100,
+          "start": 1798386600,
+          "end": 1798393800,
           "title": "Game Change",
           "year": 2012,
           "url": null
         },
         {
-          "start": 1798397100,
-          "end": 1798404840,
+          "start": 1798393800,
+          "end": 1798401600,
           "title": "A Separation",
           "year": 2011,
           "url": null
         },
         {
-          "start": 1798404840,
-          "end": 1798411800,
+          "start": 1798401600,
+          "end": 1798408500,
           "title": "Life Is Beautiful",
           "year": 1997,
           "url": null
         },
         {
-          "start": 1798411800,
-          "end": 1798418100,
+          "start": 1798408500,
+          "end": 1798414800,
           "title": "Whiplash",
           "year": 2014,
           "url": null
@@ -2728,13 +2728,13 @@
         },
         {
           "start": 1798393740,
-          "end": 1798398900,
+          "end": 1798398960,
           "title": "Windfall",
           "year": 2022,
           "url": "https://ontv.al/epg/premiere-4/windfall"
         },
         {
-          "start": 1798398900,
+          "start": 1798398960,
           "end": 1798405200,
           "title": "Aporia",
           "year": 2023,
@@ -5808,7 +5808,7 @@
         },
         {
           "start": 1798408200,
-          "end": 1798414800,
+          "end": 1798414500,
           "title": "Red Sonja",
           "year": 2025,
           "url": null
@@ -5913,7 +5913,7 @@
         },
         {
           "start": 1798408200,
-          "end": 1798414800,
+          "end": 1798414500,
           "title": "Red Sonja",
           "year": 2025,
           "url": null
