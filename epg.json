@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-27T09:55:56+00:00",
-  "generated_at_unix": 1798365356,
+  "generated_at": "2026-12-27T16:51:56+00:00",
+  "generated_at_unix": 1798390316,
   "channels": [
     {
       "id": "3-plus",
@@ -579,27 +579,27 @@
         },
         {
           "start": 1798343640,
-          "end": 1798351140,
+          "end": 1798351200,
           "title": "Mank",
           "year": 2020,
           "url": null
         },
         {
-          "start": 1798351140,
-          "end": 1798357440,
+          "start": 1798351200,
+          "end": 1798357500,
           "title": "Oranges and Sunshine",
           "year": 2010,
           "url": null
         },
         {
-          "start": 1798357440,
-          "end": 1798364640,
+          "start": 1798357500,
+          "end": 1798364700,
           "title": "Slumdog Millionaire",
           "year": 2008,
           "url": null
         },
         {
-          "start": 1798364640,
+          "start": 1798364700,
           "end": 1798371300,
           "title": "Delicacy",
           "year": 2011,
@@ -607,42 +607,56 @@
         },
         {
           "start": 1798371300,
-          "end": 1798379640,
+          "end": 1798372800,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/film-autor/unknown-show"
+        },
+        {
+          "start": 1798372800,
+          "end": 1798374600,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/film-autor/unknown-show"
+        },
+        {
+          "start": 1798374600,
+          "end": 1798383000,
           "title": "The King",
           "year": 2019,
           "url": null
         },
         {
-          "start": 1798379640,
-          "end": 1798386540,
+          "start": 1798383000,
+          "end": 1798389840,
           "title": "Escape from Alcatraz",
           "year": 1979,
           "url": null
         },
         {
-          "start": 1798386540,
-          "end": 1798393740,
+          "start": 1798389840,
+          "end": 1798397100,
           "title": "Game Change",
           "year": 2012,
           "url": null
         },
         {
-          "start": 1798393740,
-          "end": 1798401540,
+          "start": 1798397100,
+          "end": 1798404840,
           "title": "A Separation",
           "year": 2011,
           "url": null
         },
         {
-          "start": 1798401540,
-          "end": 1798408440,
+          "start": 1798404840,
+          "end": 1798411800,
           "title": "Life Is Beautiful",
           "year": 1997,
           "url": null
         },
         {
-          "start": 1798408440,
-          "end": 1798414740,
+          "start": 1798411800,
+          "end": 1798418100,
           "title": "Whiplash",
           "year": 2014,
           "url": null
@@ -2007,13 +2021,13 @@
         },
         {
           "start": 1798363740,
-          "end": 1798370040,
+          "end": 1798370100,
           "title": "Mr Holmes",
           "year": 2015,
           "url": null
         },
         {
-          "start": 1798370040,
+          "start": 1798370100,
           "end": 1798377600,
           "title": "How Do You Know",
           "year": 2010,
@@ -2028,35 +2042,35 @@
         },
         {
           "start": 1798385700,
-          "end": 1798393140,
+          "end": 1798393200,
           "title": "Only Lovers Left Alive",
           "year": 2013,
           "url": null
         },
         {
-          "start": 1798393140,
-          "end": 1798398540,
+          "start": 1798393200,
+          "end": 1798398600,
           "title": "A Christmas Detour",
           "year": 2015,
           "url": null
         },
         {
-          "start": 1798398540,
-          "end": 1798405140,
+          "start": 1798398600,
+          "end": 1798405200,
           "title": "The Scorpion King 3: Battle for Redemption",
           "year": 2012,
           "url": null
         },
         {
-          "start": 1798405140,
-          "end": 1798411440,
+          "start": 1798405200,
+          "end": 1798411500,
           "title": "Never Grow Old",
           "year": 2019,
           "url": null
         },
         {
-          "start": 1798411440,
-          "end": 1798417440,
+          "start": 1798411500,
+          "end": 1798417500,
           "title": "Cuban Fury",
           "year": 2014,
           "url": null
@@ -2714,13 +2728,13 @@
         },
         {
           "start": 1798393740,
-          "end": 1798398960,
+          "end": 1798398900,
           "title": "Windfall",
           "year": 2022,
           "url": "https://ontv.al/epg/premiere-4/windfall"
         },
         {
-          "start": 1798398960,
+          "start": 1798398900,
           "end": 1798405200,
           "title": "Aporia",
           "year": 2023,
@@ -4002,10 +4016,17 @@
         },
         {
           "start": 1798356600,
+          "end": 1798358400,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798358400,
           "end": 1798359360,
-          "title": "Duenos del Paraiso",
-          "year": null,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798359360,
@@ -4044,10 +4065,17 @@
         },
         {
           "start": 1798375500,
+          "end": 1798376400,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798376400,
           "end": 1798377480,
-          "title": "Only Murders in the Building",
-          "year": 2021,
-          "url": "https://ontv.al/epg/stinet/only-murders-in-the-building"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798377480,
@@ -4191,119 +4219,119 @@
         },
         {
           "start": 1798345140,
-          "end": 1798350900,
+          "end": 1798350840,
           "title": "Taulant Wants a Sister",
           "year": 1985,
           "url": "https://ontv.al/epg/t-hd/taulant-wants-a-sister"
         },
         {
-          "start": 1798350900,
-          "end": 1798354200,
+          "start": 1798350840,
+          "end": 1798354140,
           "title": "Vdekje në ferr",
           "year": null,
           "url": null
         },
         {
-          "start": 1798354200,
-          "end": 1798356300,
+          "start": 1798354140,
+          "end": 1798356240,
           "title": "Fotografia Marubi",
           "year": null,
           "url": null
         },
         {
-          "start": 1798356300,
-          "end": 1798359900,
+          "start": 1798356240,
+          "end": 1798359840,
           "title": "Spring Again",
           "year": 1987,
           "url": null
         },
         {
-          "start": 1798359900,
-          "end": 1798363500,
+          "start": 1798359840,
+          "end": 1798363440,
           "title": "Zemra që nuk plaken",
           "year": 1977,
           "url": null
         },
         {
-          "start": 1798363500,
-          "end": 1798367700,
+          "start": 1798363440,
+          "end": 1798367640,
           "title": "Mëngjese të reja",
           "year": 1980,
           "url": "https://ontv.al/epg/t-hd/mengjese-te-reja"
         },
         {
-          "start": 1798367700,
-          "end": 1798372800,
+          "start": 1798367640,
+          "end": 1798372740,
           "title": "Në shtëpinë tonë",
           "year": 1979,
           "url": null
         },
         {
-          "start": 1798372800,
-          "end": 1798378200,
+          "start": 1798372740,
+          "end": 1798378140,
           "title": "Rruga e lirisë",
           "year": 1983,
           "url": "https://ontv.al/epg/t-hd/rruga-e-lirise"
         },
         {
-          "start": 1798378200,
-          "end": 1798383900,
+          "start": 1798378140,
+          "end": 1798383840,
           "title": "Një emër midis njerëzve",
           "year": 1983,
           "url": "https://ontv.al/epg/t-hd/nje-emer-midis-njerezve"
         },
         {
-          "start": 1798383900,
-          "end": 1798389300,
+          "start": 1798383840,
+          "end": 1798389240,
           "title": "A Comrade from the Village",
           "year": 1980,
           "url": null
         },
         {
-          "start": 1798389300,
-          "end": 1798393800,
+          "start": 1798389240,
+          "end": 1798393740,
           "title": "When a Film Was Being Shot",
           "year": 1981,
           "url": "https://ontv.al/epg/t-hd/when-a-film-was-being-shot"
         },
         {
-          "start": 1798393800,
-          "end": 1798395420,
+          "start": 1798393740,
+          "end": 1798395360,
           "title": "Nje dopio histori 115 - Fatmir Spahiu",
           "year": null,
           "url": null
         },
         {
-          "start": 1798395420,
-          "end": 1798398000,
+          "start": 1798395360,
+          "end": 1798397940,
           "title": "Nje dopio histori 116 - Olta Gixhari",
           "year": null,
           "url": null
         },
         {
-          "start": 1798398000,
-          "end": 1798401600,
+          "start": 1798397940,
+          "end": 1798401540,
           "title": "Kostumi i mbretit",
           "year": null,
           "url": "https://ontv.al/epg/t-hd/kostumi-i-mbretit"
         },
         {
-          "start": 1798401600,
-          "end": 1798407360,
+          "start": 1798401540,
+          "end": 1798407240,
           "title": "Jeta në duart e tjetrit",
           "year": 1990,
           "url": null
         },
         {
-          "start": 1798407360,
-          "end": 1798410900,
+          "start": 1798407240,
+          "end": 1798410840,
           "title": "Zemra që nuk plaken",
           "year": 1977,
           "url": null
         },
         {
-          "start": 1798410900,
-          "end": 1798415700,
+          "start": 1798410840,
+          "end": 1798415640,
           "title": "Në shtëpinë tonë",
           "year": 1979,
           "url": null
