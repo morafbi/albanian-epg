@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-28T17:38:40+00:00",
-  "generated_at_unix": 1798479520,
+  "generated_at": "2026-12-28T19:52:29+00:00",
+  "generated_at_unix": 1798487549,
   "channels": [
     {
       "id": "3-plus",
@@ -4170,10 +4170,17 @@
         },
         {
           "start": 1798472700,
+          "end": 1798473600,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798473600,
           "end": 1798473900,
-          "title": "30 Rock",
-          "year": 2006,
-          "url": "https://ontv.al/epg/stinet/30-rock"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798473900,
