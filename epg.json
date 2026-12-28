@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-28T01:30:22+00:00",
-  "generated_at_unix": 1798421422,
+  "generated_at": "2026-12-28T08:52:58+00:00",
+  "generated_at_unix": 1798447978,
   "channels": [
     {
       "id": "3-plus",
@@ -16,13 +16,6 @@
           "title": "Come On My Son",
           "year": 2018,
           "url": null
-        },
-        {
-          "start": 1798413300,
-          "end": 1798416000,
-          "title": "S0E27 - Orphans of a Nation",
-          "year": 2019,
-          "url": "https://ontv.al/epg/3-plus/orphans-of-a-nation"
         },
         {
           "start": 1798416000,
@@ -474,41 +467,41 @@
         },
         {
           "start": 1798422540,
-          "end": 1798428240,
+          "end": 1798428180,
           "title": "Code Name Banshee",
           "year": 2022,
           "url": null
         },
         {
-          "start": 1798428240,
-          "end": 1798433400,
+          "start": 1798428180,
+          "end": 1798433340,
           "title": "Hickok",
           "year": 2017,
           "url": null
         },
         {
-          "start": 1798433400,
-          "end": 1798438560,
+          "start": 1798433340,
+          "end": 1798438500,
           "title": "Death Pursuit",
           "year": 2022,
           "url": null
         },
         {
-          "start": 1798438560,
-          "end": 1798443900,
+          "start": 1798438500,
+          "end": 1798443840,
           "title": "Crash and Burn",
           "year": 2008,
           "url": null
         },
         {
-          "start": 1798443900,
-          "end": 1798450200,
+          "start": 1798443840,
+          "end": 1798450140,
           "title": "Volcano",
           "year": 1997,
           "url": null
         },
         {
-          "start": 1798450200,
+          "start": 1798450140,
           "end": 1798458000,
           "title": "Star Trek: The Motion Picture",
           "year": 1979,
@@ -523,20 +516,20 @@
         },
         {
           "start": 1798463400,
-          "end": 1798470600,
+          "end": 1798470540,
           "title": "Dynasty Warriors",
           "year": 2021,
           "url": null
         },
         {
-          "start": 1798470600,
-          "end": 1798476300,
+          "start": 1798470540,
+          "end": 1798476240,
           "title": "Aftermath",
           "year": 2024,
           "url": null
         },
         {
-          "start": 1798476300,
+          "start": 1798476240,
           "end": 1798482300,
           "title": "Seventh Son",
           "year": 2014,
@@ -551,13 +544,13 @@
         },
         {
           "start": 1798488000,
-          "end": 1798496400,
+          "end": 1798496340,
           "title": "The Amazing Spider-Man 2",
           "year": 2014,
           "url": null
         },
         {
-          "start": 1798496400,
+          "start": 1798496340,
           "end": 1798503840,
           "title": "Die Hard 4.0",
           "year": 2007,
@@ -781,13 +774,6 @@
       "url": "https://ontv.al/epg/film-hits-hd",
       "programmes": [
         {
-          "start": 1798408800,
-          "end": 1798416000,
-          "title": "The Old Guard",
-          "year": 2020,
-          "url": null
-        },
-        {
           "start": 1798416000,
           "end": 1798422600,
           "title": "Bleed for This",
@@ -908,13 +894,13 @@
         },
         {
           "start": 1798426800,
-          "end": 1798432500,
+          "end": 1798432440,
           "title": "High Anxiety",
           "year": 1977,
           "url": null
         },
         {
-          "start": 1798432500,
+          "start": 1798432440,
           "end": 1798438500,
           "title": "Eccezzziunale... veramente",
           "year": 1982,
@@ -936,13 +922,13 @@
         },
         {
           "start": 1798446600,
-          "end": 1798453500,
+          "end": 1798453440,
           "title": "The Immature",
           "year": 2011,
           "url": null
         },
         {
-          "start": 1798453500,
+          "start": 1798453440,
           "end": 1798459200,
           "title": "Dear Dictator",
           "year": 2017,
@@ -950,20 +936,20 @@
         },
         {
           "start": 1798459200,
-          "end": 1798466100,
+          "end": 1798466040,
           "title": "You People",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798466100,
-          "end": 1798472100,
+          "start": 1798466040,
+          "end": 1798472040,
           "title": "Couple Therapy for Cheaters",
           "year": 2017,
           "url": null
         },
         {
-          "start": 1798472100,
+          "start": 1798472040,
           "end": 1798477800,
           "title": "The Heist",
           "year": 2009,
@@ -978,13 +964,13 @@
         },
         {
           "start": 1798483500,
-          "end": 1798489800,
+          "end": 1798489740,
           "title": "Nutcrackers",
           "year": 2024,
           "url": "https://ontv.al/epg/film-komedi/nutcrackers"
         },
         {
-          "start": 1798489800,
+          "start": 1798489740,
           "end": 1798496700,
           "title": "Beverly Hills Cop: Axel Foley",
           "year": 2024,
@@ -1117,13 +1103,6 @@
       "url": "https://ontv.al/epg/gold-hd",
       "programmes": [
         {
-          "start": 1798410000,
-          "end": 1798416000,
-          "title": "Animals",
-          "year": 2026,
-          "url": "https://ontv.al/epg/gold-hd/animals"
-        },
-        {
           "start": 1798416000,
           "end": 1798423200,
           "title": "Tenzing",
@@ -1163,14 +1142,14 @@
           "end": 1798456500,
           "title": "Mutiny",
           "year": 2026,
-          "url": null
+          "url": "https://ontv.al/epg/gold-hd/mutiny"
         },
         {
           "start": 1798456500,
           "end": 1798467300,
           "title": "The Odyssey",
           "year": 2026,
-          "url": null
+          "url": "https://ontv.al/epg/gold-hd/the-odyssey"
         },
         {
           "start": 1798467300,
@@ -1198,14 +1177,14 @@
           "end": 1798494300,
           "title": "Mutiny",
           "year": 2026,
-          "url": null
+          "url": "https://ontv.al/epg/gold-hd/mutiny"
         },
         {
           "start": 1798494300,
           "end": 1798505100,
           "title": "The Odyssey",
           "year": 2026,
-          "url": null
+          "url": "https://ontv.al/epg/gold-hd/the-odyssey"
         }
       ]
     },
@@ -2402,14 +2381,14 @@
           "end": 1798486020,
           "title": "Bullet Train",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/bullet-train"
         },
         {
           "start": 1798486020,
           "end": 1798491600,
           "title": "Blowback",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/blowback"
         },
         {
           "start": 1798491600,
@@ -2514,14 +2493,14 @@
           "end": 1798485540,
           "title": "Raven’s Hollow",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/ravens-hollow"
         },
         {
           "start": 1798485540,
           "end": 1798491600,
           "title": "American Carnage",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/american-carnage"
         },
         {
           "start": 1798491600,
@@ -2626,14 +2605,14 @@
           "end": 1798486020,
           "title": "Silverton Siege",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/silverton-siege"
         },
         {
           "start": 1798486020,
           "end": 1798491600,
           "title": "The Noel Diary",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/the-noel-diary"
         },
         {
           "start": 1798491600,
@@ -2738,14 +2717,14 @@
           "end": 1798485420,
           "title": "His Only Son",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/his-only-son"
         },
         {
           "start": 1798485420,
           "end": 1798491600,
           "title": "Strange World",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/strange-world"
         },
         {
           "start": 1798491600,
@@ -2774,13 +2753,6 @@
           "title": "Andrew Schulz: LIFE",
           "year": 2025,
           "url": null
-        },
-        {
-          "start": 1798415580,
-          "end": 1798416000,
-          "title": "Promo & Publicitet",
-          "year": null,
-          "url": "https://ontv.al/epg/prime-tv/promo-publicitet"
         },
         {
           "start": 1798416000,
@@ -3665,13 +3637,6 @@
           "url": "https://ontv.al/epg/star-life/chicago-med"
         },
         {
-          "start": 1798412700,
-          "end": 1798416000,
-          "title": "S7E15 - Chicago Med",
-          "year": 2021,
-          "url": "https://ontv.al/epg/star-life/chicago-med"
-        },
-        {
           "start": 1798416000,
           "end": 1798418700,
           "title": "S9E15 - Chicago Fire",
@@ -3907,7 +3872,7 @@
           "end": 1798417200,
           "title": "The Amazing Spider-Man 2",
           "year": 2014,
-          "url": null
+          "url": "https://ontv.al/epg/star-movies/the-amazing-spider-man-2"
         },
         {
           "start": 1798417200,
@@ -4038,13 +4003,6 @@
         {
           "start": 1798412400,
           "end": 1798413900,
-          "title": "Room 104",
-          "year": 2017,
-          "url": "https://ontv.al/epg/stinet/room-104"
-        },
-        {
-          "start": 1798413900,
-          "end": 1798416000,
           "title": "Room 104",
           "year": 2017,
           "url": "https://ontv.al/epg/stinet/room-104"
@@ -4540,18 +4498,11 @@
       "url": "https://ontv.al/epg/tring-classics",
       "programmes": [
         {
-          "start": 1798408800,
-          "end": 1798416000,
-          "title": "Blue Velvet",
-          "year": 1986,
-          "url": null
-        },
-        {
           "start": 1798416000,
           "end": 1798422000,
           "title": "Tears in the Rain",
           "year": 1988,
-          "url": "https://ontv.al/epg/tring-classics/tears-in-the-rain"
+          "url": null
         },
         {
           "start": 1798422000,
@@ -4873,7 +4824,7 @@
           "end": 1798428000,
           "title": "Twelve Men of Christmas",
           "year": 2009,
-          "url": "https://ontv.al/epg/tring-family/twelve-men-of-christmas"
+          "url": null
         },
         {
           "start": 1798428000,
@@ -5196,13 +5147,6 @@
           "title": "S0E8 - Special Ops: Lioness",
           "year": 2023,
           "url": "https://ontv.al/epg/tring-series/special-ops-lioness"
-        },
-        {
-          "start": 1798413300,
-          "end": 1798416000,
-          "title": "S3E5 - Mr. Robot",
-          "year": null,
-          "url": "https://ontv.al/epg/tring-series/mr-robot-2"
         },
         {
           "start": 1798416000,
