@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-28T08:52:58+00:00",
-  "generated_at_unix": 1798447978,
+  "generated_at": "2026-12-28T17:36:23+00:00",
+  "generated_at_unix": 1798479383,
   "channels": [
     {
       "id": "3-plus",
@@ -222,10 +222,10 @@
         },
         {
           "start": 1798496700,
-          "end": 1798498800,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/3-plus/unknown-show"
+          "end": 1798499400,
+          "title": "S0E30 - Innocence",
+          "year": 2021,
+          "url": "https://ontv.al/epg/3-plus/innocence"
         }
       ]
     },
@@ -922,13 +922,13 @@
         },
         {
           "start": 1798446600,
-          "end": 1798453440,
+          "end": 1798453500,
           "title": "The Immature",
           "year": 2011,
           "url": null
         },
         {
-          "start": 1798453440,
+          "start": 1798453500,
           "end": 1798459200,
           "title": "Dear Dictator",
           "year": 2017,
@@ -936,20 +936,20 @@
         },
         {
           "start": 1798459200,
-          "end": 1798466040,
+          "end": 1798466100,
           "title": "You People",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798466040,
-          "end": 1798472040,
+          "start": 1798466100,
+          "end": 1798472100,
           "title": "Couple Therapy for Cheaters",
           "year": 2017,
           "url": null
         },
         {
-          "start": 1798472040,
+          "start": 1798472100,
           "end": 1798477800,
           "title": "The Heist",
           "year": 2009,
@@ -964,13 +964,13 @@
         },
         {
           "start": 1798483500,
-          "end": 1798489740,
+          "end": 1798489800,
           "title": "Nutcrackers",
           "year": 2024,
           "url": "https://ontv.al/epg/film-komedi/nutcrackers"
         },
         {
-          "start": 1798489740,
+          "start": 1798489800,
           "end": 1798496700,
           "title": "Beverly Hills Cop: Axel Foley",
           "year": 2024,
@@ -1398,10 +1398,17 @@
         },
         {
           "start": 1798494900,
-          "end": 1798500300,
+          "end": 1798498200,
           "title": "S0E36 - Matter of Respect",
           "year": 2014,
           "url": "https://ontv.al/epg/kanald-drama/matter-of-respect"
+        },
+        {
+          "start": 1798498200,
+          "end": 1798500600,
+          "title": "S0E70 - Price of Passion",
+          "year": 2017,
+          "url": "https://ontv.al/epg/kanald-drama/price-of-passion"
         }
       ]
     },
@@ -2294,10 +2301,10 @@
         },
         {
           "start": 1798496700,
-          "end": 1798498800,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/novelas/unknown-show"
+          "end": 1798499400,
+          "title": "S0E124 - Mujer comprada",
+          "year": 2009,
+          "url": "https://ontv.al/epg/novelas/mujer-comprada"
         }
       ]
     },
@@ -2665,13 +2672,13 @@
         },
         {
           "start": 1798436940,
-          "end": 1798442160,
+          "end": 1798442100,
           "title": "Windfall",
           "year": 2022,
           "url": "https://ontv.al/epg/premiere-4/windfall"
         },
         {
-          "start": 1798442160,
+          "start": 1798442100,
           "end": 1798448400,
           "title": "Aporia",
           "year": 2023,
@@ -3289,9 +3296,9 @@
         {
           "start": 1798463700,
           "end": 1798466400,
-          "title": "Blake Shelton - Një Krishtlindje Jo familjare",
-          "year": null,
-          "url": "https://ontv.al/epg/smile/blake-shelton-nje-krishtlindje-jo-familjare"
+          "title": "Blake Shelton’s Not So Family Christmas",
+          "year": 2012,
+          "url": null
         },
         {
           "start": 1798466400,
@@ -3400,10 +3407,10 @@
         },
         {
           "start": 1798497900,
-          "end": 1798502400,
-          "title": "Tring Smile",
-          "year": null,
-          "url": "https://ontv.al/epg/smile/tring-smile"
+          "end": 1798503300,
+          "title": "Firefighters",
+          "year": 1985,
+          "url": null
         }
       ]
     },
@@ -4073,16 +4080,16 @@
         {
           "start": 1798440900,
           "end": 1798443480,
-          "title": "Duenos del Paraiso",
-          "year": null,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
+          "title": "Duenos Del Paraiso",
+          "year": 2015,
+          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
         },
         {
           "start": 1798443480,
           "end": 1798446600,
-          "title": "Duenos del Paraiso",
-          "year": null,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
+          "title": "Duenos Del Paraiso",
+          "year": 2015,
+          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
         },
         {
           "start": 1798446600,
@@ -4128,10 +4135,17 @@
         },
         {
           "start": 1798462200,
+          "end": 1798462800,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798462800,
           "end": 1798464300,
-          "title": "Only Murders in the Building",
-          "year": 2021,
-          "url": "https://ontv.al/epg/stinet/only-murders-in-the-building"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798464300,
@@ -4142,17 +4156,17 @@
         },
         {
           "start": 1798467000,
-          "end": 1798469640,
-          "title": "Duenos del Paraiso",
-          "year": null,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
+          "end": 1798469580,
+          "title": "Duenos Del Paraiso",
+          "year": 2015,
+          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
         },
         {
-          "start": 1798469640,
+          "start": 1798469580,
           "end": 1798472700,
-          "title": "Duenos del Paraiso",
-          "year": null,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso"
+          "title": "Duenos Del Paraiso",
+          "year": 2015,
+          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
         },
         {
           "start": 1798472700,
@@ -4184,13 +4198,13 @@
         },
         {
           "start": 1798481700,
-          "end": 1798482960,
+          "end": 1798482900,
           "title": "Schitt’s Creek",
           "year": 2015,
           "url": "https://ontv.al/epg/stinet/schitts-creek"
         },
         {
-          "start": 1798482960,
+          "start": 1798482900,
           "end": 1798485000,
           "title": "Schitt’s Creek",
           "year": 2015,
@@ -4282,34 +4296,34 @@
         },
         {
           "start": 1798438800,
-          "end": 1798443300,
+          "end": 1798443240,
           "title": "Këngë dashurie me korba",
           "year": null,
           "url": "https://ontv.al/epg/t-hd/kenge-dashurie-me-korba"
         },
         {
-          "start": 1798443300,
-          "end": 1798447200,
+          "start": 1798443240,
+          "end": 1798447140,
           "title": "Bregu i ashpër",
           "year": 1988,
           "url": null
         },
         {
-          "start": 1798447200,
-          "end": 1798453800,
+          "start": 1798447140,
+          "end": 1798453740,
           "title": "Skëterrë ’43",
           "year": 1980,
           "url": "https://ontv.al/epg/t-hd/sketerre-43"
         },
         {
-          "start": 1798453800,
-          "end": 1798459860,
+          "start": 1798453740,
+          "end": 1798459800,
           "title": "The First Years",
           "year": 1965,
           "url": "https://ontv.al/epg/t-hd/the-first-years"
         },
         {
-          "start": 1798459860,
+          "start": 1798459800,
           "end": 1798464600,
           "title": "Behind the Stone Walls",
           "year": 1979,
@@ -4317,41 +4331,41 @@
         },
         {
           "start": 1798464600,
-          "end": 1798470300,
+          "end": 1798470240,
           "title": "Asgjë nuk harrohet",
           "year": 1985,
           "url": "https://ontv.al/epg/t-hd/asgje-nuk-harrohet"
         },
         {
-          "start": 1798470300,
-          "end": 1798476000,
+          "start": 1798470240,
+          "end": 1798475940,
           "title": "The Living Wall",
           "year": 1989,
           "url": null
         },
         {
-          "start": 1798476000,
-          "end": 1798480800,
+          "start": 1798475940,
+          "end": 1798480740,
           "title": "Hana",
           "year": null,
           "url": null
         },
         {
-          "start": 1798480800,
-          "end": 1798482960,
+          "start": 1798480740,
+          "end": 1798482900,
           "title": "Gjurme Shqiptare",
           "year": 2014,
           "url": "https://ontv.al/epg/t-hd/gjurme-shqiptare"
         },
         {
-          "start": 1798482960,
-          "end": 1798485300,
+          "start": 1798482900,
+          "end": 1798485240,
           "title": "Gjurme Shqiptare",
           "year": 2014,
           "url": "https://ontv.al/epg/t-hd/gjurme-shqiptare"
         },
         {
-          "start": 1798485300,
+          "start": 1798485240,
           "end": 1798488900,
           "title": "Imazhi i Humbur i Popajve",
           "year": null,
@@ -4373,7 +4387,7 @@
         },
         {
           "start": 1798496100,
-          "end": 1798500000,
+          "end": 1798499940,
           "title": "Bregu i ashpër",
           "year": 1988,
           "url": null
@@ -4472,23 +4486,16 @@
         {
           "start": 1798488000,
           "end": 1798493700,
-          "title": "1993",
-          "year": 2023,
+          "title": "1992",
+          "year": 2022,
           "url": null
         },
         {
           "start": 1798493700,
-          "end": 1798495200,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/tring-action-hd/unknown-show"
-        },
-        {
-          "start": 1798495200,
-          "end": 1798498800,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/tring-action-hd/unknown-show"
+          "end": 1798499400,
+          "title": "Hercules",
+          "year": 1958,
+          "url": null
         }
       ]
     },
@@ -4563,7 +4570,7 @@
         {
           "start": 1798480500,
           "end": 1798488000,
-          "title": "Misioni i Shenjtë",
+          "title": "The Mission",
           "year": 1986,
           "url": null
         },
@@ -4674,17 +4681,10 @@
         },
         {
           "start": 1798494300,
-          "end": 1798495200,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/tring-collection/unknown-show"
-        },
-        {
-          "start": 1798495200,
-          "end": 1798498800,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/tring-collection/unknown-show"
+          "end": 1798501500,
+          "title": "Glory",
+          "year": 1989,
+          "url": null
         }
       ]
     },
@@ -4724,9 +4724,9 @@
         {
           "start": 1798430700,
           "end": 1798436400,
-          "title": "Zoti Dids",
-          "year": null,
-          "url": "https://ontv.al/epg/tring-comedy/zoti-dids"
+          "title": "Mr. Deeds",
+          "year": 2002,
+          "url": null
         },
         {
           "start": 1798436400,
@@ -4787,9 +4787,9 @@
         {
           "start": 1798488000,
           "end": 1798493700,
-          "title": "Filmi i frikshëm",
-          "year": null,
-          "url": "https://ontv.al/epg/tring-comedy/filmi-i-frikshem"
+          "title": "Scary Movie",
+          "year": 2000,
+          "url": null
         },
         {
           "start": 1798493700,
@@ -4815,8 +4815,8 @@
         {
           "start": 1798417500,
           "end": 1798422900,
-          "title": "Një Dëshirë më Shumë",
-          "year": null,
+          "title": "Holiday Switch",
+          "year": 2007,
           "url": null
         },
         {
@@ -4864,8 +4864,8 @@
         {
           "start": 1798456800,
           "end": 1798462200,
-          "title": "Sekreti i Krishtlindjes",
-          "year": null,
+          "title": "Christmas Under Wraps",
+          "year": 2014,
           "url": null
         },
         {
@@ -4885,8 +4885,8 @@
         {
           "start": 1798473900,
           "end": 1798479000,
-          "title": "Magjia e Krishtlindjes",
-          "year": null,
+          "title": "If Only I Had Christmas",
+          "year": 2020,
           "url": null
         },
         {
@@ -4912,10 +4912,10 @@
         },
         {
           "start": 1798496400,
-          "end": 1798502400,
-          "title": "Programi i Tring Family",
-          "year": null,
-          "url": "https://ontv.al/epg/tring-family/programi-i-tring-family"
+          "end": 1798501800,
+          "title": "The Santa Clause 3: The Escape Clause",
+          "year": 2006,
+          "url": null
         }
       ]
     },
@@ -5024,10 +5024,10 @@
         },
         {
           "start": 1798495200,
-          "end": 1798498800,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/tring-fantasy/unknown-show"
+          "end": 1798501800,
+          "title": "Captive State",
+          "year": 2019,
+          "url": null
         }
       ]
     },
@@ -5116,23 +5116,16 @@
         {
           "start": 1798488000,
           "end": 1798494900,
-          "title": "Rrengu",
-          "year": null,
+          "title": "The Hoax",
+          "year": 2006,
           "url": null
         },
         {
           "start": 1798494900,
-          "end": 1798495200,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/tring-life/unknown-show"
-        },
-        {
-          "start": 1798495200,
-          "end": 1798498800,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/tring-life/unknown-show"
+          "end": 1798502700,
+          "title": "Miss Sloane",
+          "year": 2016,
+          "url": null
         }
       ]
     },
@@ -5339,10 +5332,10 @@
         },
         {
           "start": 1798497600,
-          "end": 1798498800,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/tring-series/unknown-show"
+          "end": 1798501200,
+          "title": "S2E6 - The Gentlemen",
+          "year": 2024,
+          "url": "https://ontv.al/epg/tring-series/the-gentlemen"
         }
       ]
     },
@@ -5571,16 +5564,16 @@
         {
           "start": 1798488000,
           "end": 1798495200,
-          "title": "Downton Abbey - Finalja e Madhe",
+          "title": "Downton Abbey: The Grand Finale",
           "year": 2025,
           "url": null
         },
         {
           "start": 1798495200,
-          "end": 1798498800,
-          "title": "Unknown show",
-          "year": 2026,
-          "url": "https://ontv.al/epg/tring-super-hd/unknown-show"
+          "end": 1798500600,
+          "title": "The Voice of Hind Rajab",
+          "year": 2025,
+          "url": null
         }
       ]
     },
@@ -5801,10 +5794,10 @@
         },
         {
           "start": 1798497600,
-          "end": 1798502400,
-          "title": "Turkish Stories",
-          "year": null,
-          "url": "https://ontv.al/epg/turkish-stories/turkish-stories"
+          "end": 1798500600,
+          "title": "S0E18 - Benim Adim Melek",
+          "year": 2019,
+          "url": "https://ontv.al/epg/turkish-stories/benim-adim-melek"
         }
       ]
     },
