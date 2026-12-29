@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-29T10:35:00+00:00",
-  "generated_at_unix": 1798540500,
+  "generated_at": "2026-12-29T18:19:01+00:00",
+  "generated_at_unix": 1798568341,
   "channels": [
     {
       "id": "3-plus",
@@ -425,13 +425,13 @@
         },
         {
           "start": 1798574400,
-          "end": 1798579500,
+          "end": 1798579560,
           "title": "The Naked Gun",
           "year": 2025,
           "url": null
         },
         {
-          "start": 1798579500,
+          "start": 1798579560,
           "end": 1798587600,
           "title": "Kingsman - The Golden Circle",
           "year": 2017,
@@ -803,49 +803,49 @@
         },
         {
           "start": 1798535280,
-          "end": 1798542420,
+          "end": 1798542300,
           "title": "Tetris",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798542420,
-          "end": 1798551180,
+          "start": 1798542300,
+          "end": 1798551000,
           "title": "I Wanna Dance with Somebody",
           "year": 2022,
           "url": null
         },
         {
-          "start": 1798551180,
-          "end": 1798558680,
+          "start": 1798551000,
+          "end": 1798558500,
           "title": "The Life List",
           "year": 2025,
           "url": null
         },
         {
-          "start": 1798558680,
-          "end": 1798565880,
+          "start": 1798558500,
+          "end": 1798565700,
           "title": "The Devil Wears Prada 2",
           "year": 2026,
           "url": "https://ontv.al/epg/film-hits-hd/the-devil-wears-prada-2"
         },
         {
-          "start": 1798565880,
-          "end": 1798574580,
+          "start": 1798565700,
+          "end": 1798574400,
           "title": "Disclosure Day",
           "year": 2026,
           "url": "https://ontv.al/epg/film-hits-hd/disclosure-day"
         },
         {
-          "start": 1798574580,
-          "end": 1798584780,
+          "start": 1798574400,
+          "end": 1798584660,
           "title": "Mission: Impossible - The Final Reckoning",
           "year": 2025,
           "url": null
         },
         {
-          "start": 1798584780,
-          "end": 1798592880,
+          "start": 1798584660,
+          "end": 1798592700,
           "title": "Kill Boksoon",
           "year": 2023,
           "url": null
@@ -2574,10 +2574,17 @@
         },
         {
           "start": 1798578000,
-          "end": 1798585200,
+          "end": 1798585140,
           "title": "To Catch a Killer",
           "year": 2023,
           "url": null
+        },
+        {
+          "start": 1798585140,
+          "end": 1798589700,
+          "title": "Marooned Awakening",
+          "year": 2022,
+          "url": "https://ontv.al/epg/premiere-3/marooned-awakening"
         }
       ]
     },
@@ -4107,10 +4114,17 @@
         },
         {
           "start": 1798532400,
+          "end": 1798534800,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798534800,
           "end": 1798534980,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798534980,
@@ -4177,10 +4191,17 @@
         },
         {
           "start": 1798559400,
+          "end": 1798560000,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798560000,
           "end": 1798560600,
-          "title": "30 Rock",
-          "year": 2006,
-          "url": "https://ontv.al/epg/stinet/30-rock"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798560600,
@@ -4829,22 +4850,22 @@
         {
           "start": 1798501800,
           "end": 1798507200,
-          "title": "Babagjyshi i Keq 2",
-          "year": null,
+          "title": "Bad Santa 2",
+          "year": 2016,
           "url": null
         },
         {
           "start": 1798507200,
           "end": 1798512900,
-          "title": "Super Krishtlindje",
-          "year": null,
+          "title": "The Santa Clause",
+          "year": 1994,
           "url": null
         },
         {
           "start": 1798512900,
           "end": 1798518300,
-          "title": "Mrekullia e Zemrës",
-          "year": null,
+          "title": "Miracle of the Heart",
+          "year": 2005,
           "url": null
         },
         {
@@ -4913,9 +4934,9 @@
         {
           "start": 1798570800,
           "end": 1798576500,
-          "title": "Babai Im Shpëton Krishtlindjen 2",
-          "year": null,
-          "url": "https://ontv.al/epg/tring-family/babai-im-shpeton-krishtlindjen-2"
+          "title": "The Night My Dad Saved Christmas 2",
+          "year": 2025,
+          "url": null
         },
         {
           "start": 1798576500,
@@ -5131,7 +5152,7 @@
           "start": 1798574400,
           "end": 1798581900,
           "title": "Steve Jobs",
-          "year": null,
+          "year": 2015,
           "url": null
         },
         {
@@ -5906,13 +5927,13 @@
         },
         {
           "start": 1798574400,
-          "end": 1798579500,
+          "end": 1798579560,
           "title": "The Naked Gun",
           "year": 2025,
           "url": null
         },
         {
-          "start": 1798579500,
+          "start": 1798579560,
           "end": 1798587600,
           "title": "Kingsman - The Golden Circle",
           "year": 2017,
@@ -6011,13 +6032,13 @@
         },
         {
           "start": 1798574400,
-          "end": 1798579500,
+          "end": 1798579560,
           "title": "The Naked Gun",
           "year": 2025,
           "url": null
         },
         {
-          "start": 1798579500,
+          "start": 1798579560,
           "end": 1798587600,
           "title": "Kingsman - The Golden Circle",
           "year": 2017,
