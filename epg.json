@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-29T23:53:18+00:00",
-  "generated_at_unix": 1798588398,
+  "generated_at": "2026-12-30T05:30:34+00:00",
+  "generated_at_unix": 1798608634,
   "channels": [
     {
       "id": "3-plus",
@@ -16,13 +16,6 @@
           "title": "S0E31 - Innocence",
           "year": 2021,
           "url": "https://ontv.al/epg/3-plus/innocence"
-        },
-        {
-          "start": 1798585800,
-          "end": 1798588800,
-          "title": "S0E29 - Orphans of a Nation",
-          "year": 2019,
-          "url": "https://ontv.al/epg/3-plus/orphans-of-a-nation"
         },
         {
           "start": 1798588800,
@@ -2111,13 +2104,6 @@
           "url": "https://ontv.al/epg/novelas/mujer-comprada"
         },
         {
-          "start": 1798585800,
-          "end": 1798588800,
-          "title": "S0E10 - Fati",
-          "year": 2023,
-          "url": "https://ontv.al/epg/novelas/fati"
-        },
-        {
           "start": 1798588800,
           "end": 1798591500,
           "title": "S0E164 - Italian Bride",
@@ -2381,21 +2367,21 @@
           "end": 1798641840,
           "title": "The Fabelmans",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/the-fabelmans"
         },
         {
           "start": 1798641840,
           "end": 1798647120,
           "title": "The Requin",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/the-requin"
         },
         {
           "start": 1798647120,
           "end": 1798654260,
           "title": "Saw 10",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/saw-10"
         },
         {
           "start": 1798654260,
@@ -2507,7 +2493,7 @@
           "end": 1798664400,
           "title": "Redeeming Love",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/redeeming-love"
         },
         {
           "start": 1798664400,
@@ -2535,7 +2521,7 @@
           "end": 1798589700,
           "title": "Marooned Awakening",
           "year": 2022,
-          "url": "https://ontv.al/epg/premiere-3/marooned-awakening"
+          "url": null
         },
         {
           "start": 1798589700,
@@ -2612,14 +2598,14 @@
           "end": 1798659300,
           "title": "Athena",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/athena"
         },
         {
           "start": 1798659300,
           "end": 1798664400,
           "title": "Dissonance",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/dissonance"
         },
         {
           "start": 1798664400,
@@ -2724,14 +2710,14 @@
           "end": 1798657200,
           "title": "Beyond the Summit",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/beyond-the-summit"
         },
         {
           "start": 1798657200,
           "end": 1798664400,
           "title": "Candy Cane Lane",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/candy-cane-lane"
         },
         {
           "start": 1798664400,
@@ -2753,13 +2739,6 @@
           "title": "WAGS",
           "year": 2015,
           "url": "https://ontv.al/epg/prime-tv/wags-2"
-        },
-        {
-          "start": 1798588320,
-          "end": 1798588800,
-          "title": "Promo & Publicitet",
-          "year": null,
-          "url": "https://ontv.al/epg/prime-tv/promo-publicitet"
         },
         {
           "start": 1798588800,
@@ -3728,13 +3707,6 @@
           "url": "https://ontv.al/epg/star-life/how-i-met-your-mother"
         },
         {
-          "start": 1798587000,
-          "end": 1798588800,
-          "title": "S1E2 - How I Met Your Mother",
-          "year": 2005,
-          "url": "https://ontv.al/epg/star-life/how-i-met-your-mother"
-        },
-        {
           "start": 1798588800,
           "end": 1798591800,
           "title": "S8E2 - The Vampire Diaries",
@@ -3952,13 +3924,6 @@
       "url": "https://ontv.al/epg/star-movies",
       "programmes": [
         {
-          "start": 1798581300,
-          "end": 1798588800,
-          "title": "xXx: Return of Xander Cage",
-          "year": 2017,
-          "url": null
-        },
-        {
           "start": 1798588800,
           "end": 1798596000,
           "title": "The Danish Girl",
@@ -4040,7 +4005,7 @@
           "end": 1798648800,
           "title": "The Associate",
           "year": 1996,
-          "url": null
+          "url": "https://ontv.al/epg/star-movies/the-associate"
         },
         {
           "start": 1798648800,
@@ -4093,10 +4058,17 @@
         },
         {
           "start": 1798590900,
+          "end": 1798592400,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798592400,
           "end": 1798593480,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798593480,
@@ -5247,13 +5219,6 @@
           "url": "https://ontv.al/epg/tring-series/the-gentlemen"
         },
         {
-          "start": 1798585800,
-          "end": 1798588800,
-          "title": "S3E7 - Mr. Robot",
-          "year": null,
-          "url": "https://ontv.al/epg/tring-series/mr-robot-2"
-        },
-        {
           "start": 1798588800,
           "end": 1798591800,
           "title": "S1E5 - Tehran",
@@ -5615,7 +5580,7 @@
           "end": 1798612200,
           "title": "Babylon",
           "year": 2022,
-          "url": "https://ontv.al/epg/tring-super-hd/babylon"
+          "url": null
         },
         {
           "start": 1798612200,
@@ -5664,14 +5629,14 @@
           "end": 1798661100,
           "title": "The Six Triple Eight",
           "year": 2024,
-          "url": "https://ontv.al/epg/tring-super-hd/the-six-triple-eight"
+          "url": null
         },
         {
           "start": 1798661100,
           "end": 1798669800,
           "title": "Wake Up Dead Man",
           "year": 2025,
-          "url": null
+          "url": "https://ontv.al/epg/tring-super-hd/wake-up-dead-man"
         },
         {
           "start": 1798669800,
