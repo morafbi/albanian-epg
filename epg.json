@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-30T05:30:34+00:00",
-  "generated_at_unix": 1798608634,
+  "generated_at": "2026-12-30T13:12:22+00:00",
+  "generated_at_unix": 1798636342,
   "channels": [
     {
       "id": "3-plus",
@@ -950,13 +950,13 @@
         },
         {
           "start": 1798650000,
-          "end": 1798656300,
+          "end": 1798656240,
           "title": "1000 Miles from Christmas",
           "year": 2021,
           "url": "https://ontv.al/epg/film-komedi/1000-miles-from-christmas"
         },
         {
-          "start": 1798656300,
+          "start": 1798656240,
           "end": 1798662300,
           "title": "For Love or Money",
           "year": 2019,
@@ -964,14 +964,14 @@
         },
         {
           "start": 1798662300,
-          "end": 1798668900,
+          "end": 1798668840,
           "title": "Superchondriac",
           "year": 2014,
           "url": null
         },
         {
-          "start": 1798668900,
-          "end": 1798674600,
+          "start": 1798668840,
+          "end": 1798674540,
           "title": "Relative Strangers",
           "year": 2006,
           "url": null
@@ -4100,17 +4100,17 @@
         },
         {
           "start": 1798606800,
-          "end": 1798609800,
+          "end": 1798610400,
           "title": "Chicago Med",
           "year": 2015,
           "url": "https://ontv.al/epg/stinet/chicago-med"
         },
         {
-          "start": 1798609800,
+          "start": 1798610400,
           "end": 1798611060,
-          "title": "Schitt’s Creek",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/schitts-creek"
+          "title": "Stinet",
+          "year": null,
+          "url": "https://ontv.al/epg/stinet/stinet"
         },
         {
           "start": 1798611060,
@@ -4121,10 +4121,17 @@
         },
         {
           "start": 1798613400,
+          "end": 1798614000,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798614000,
           "end": 1798614600,
-          "title": "30 Rock",
-          "year": 2006,
-          "url": "https://ontv.al/epg/stinet/30-rock"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798614600,
@@ -4135,10 +4142,17 @@
         },
         {
           "start": 1798616400,
+          "end": 1798617600,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798617600,
           "end": 1798619160,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798619160,
