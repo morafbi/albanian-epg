@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-30T13:12:22+00:00",
-  "generated_at_unix": 1798636342,
+  "generated_at": "2026-12-30T20:17:42+00:00",
+  "generated_at_unix": 1798661862,
   "channels": [
     {
       "id": "3-plus",
@@ -306,13 +306,13 @@
         },
         {
           "start": 1798644000,
-          "end": 1798649640,
+          "end": 1798649580,
           "title": "Corporate",
           "year": 2017,
           "url": null
         },
         {
-          "start": 1798649640,
+          "start": 1798649580,
           "end": 1798655100,
           "title": "U Want Me 2 Kill Him?",
           "year": 2013,
@@ -327,14 +327,14 @@
         },
         {
           "start": 1798660800,
-          "end": 1798667400,
+          "end": 1798667340,
           "title": "Freedom",
           "year": 2024,
           "url": null
         },
         {
-          "start": 1798667400,
-          "end": 1798672560,
+          "start": 1798667340,
+          "end": 1798672500,
           "title": "Essential Killing",
           "year": 2010,
           "url": null
@@ -544,13 +544,13 @@
         },
         {
           "start": 1798660800,
-          "end": 1798666800,
+          "end": 1798666860,
           "title": "Boudica: Queen of War",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798666800,
+          "start": 1798666860,
           "end": 1798672800,
           "title": "A Good Day to Die Hard",
           "year": 2013,
@@ -747,13 +747,13 @@
         },
         {
           "start": 1798658220,
-          "end": 1798664400,
+          "end": 1798664340,
           "title": "To Write Love on Her Arms",
           "year": 2012,
           "url": null
         },
         {
-          "start": 1798664400,
+          "start": 1798664340,
           "end": 1798670880,
           "title": "War Flowers",
           "year": 2012,
@@ -761,7 +761,7 @@
         },
         {
           "start": 1798670880,
-          "end": 1798677540,
+          "end": 1798677480,
           "title": "Bob Trevino Likes It",
           "year": 2024,
           "url": "https://ontv.al/epg/film-drame/bob-trevino-likes-it"
@@ -950,13 +950,13 @@
         },
         {
           "start": 1798650000,
-          "end": 1798656240,
+          "end": 1798656300,
           "title": "1000 Miles from Christmas",
           "year": 2021,
           "url": "https://ontv.al/epg/film-komedi/1000-miles-from-christmas"
         },
         {
-          "start": 1798656240,
+          "start": 1798656300,
           "end": 1798662300,
           "title": "For Love or Money",
           "year": 2019,
@@ -964,14 +964,14 @@
         },
         {
           "start": 1798662300,
-          "end": 1798668840,
+          "end": 1798668900,
           "title": "Superchondriac",
           "year": 2014,
           "url": null
         },
         {
-          "start": 1798668840,
-          "end": 1798674540,
+          "start": 1798668900,
+          "end": 1798674600,
           "title": "Relative Strangers",
           "year": 2006,
           "url": null
@@ -1069,21 +1069,21 @@
         },
         {
           "start": 1798656600,
-          "end": 1798661400,
+          "end": 1798661460,
           "title": "Rare Exports: A Christmas Tale",
           "year": 2010,
           "url": "https://ontv.al/epg/film-thriller/rare-exports-a-christmas-tale"
         },
         {
-          "start": 1798661400,
-          "end": 1798668000,
+          "start": 1798661460,
+          "end": 1798667940,
           "title": "Flatliners",
           "year": 2017,
           "url": null
         },
         {
-          "start": 1798668000,
-          "end": 1798674900,
+          "start": 1798667940,
+          "end": 1798674840,
           "title": "30 Days of Night",
           "year": 2007,
           "url": null
@@ -2063,13 +2063,13 @@
         },
         {
           "start": 1798651200,
-          "end": 1798656960,
+          "end": 1798656900,
           "title": "Air",
           "year": 2015,
           "url": null
         },
         {
-          "start": 1798656960,
+          "start": 1798656900,
           "end": 1798664400,
           "title": "Many Kisses Later",
           "year": 2009,
@@ -4177,10 +4177,17 @@
         },
         {
           "start": 1798628100,
+          "end": 1798628400,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798628400,
           "end": 1798629300,
-          "title": "Schitt’s Creek",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/schitts-creek"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798629300,
@@ -4205,10 +4212,17 @@
         },
         {
           "start": 1798637400,
+          "end": 1798639200,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798639200,
           "end": 1798640100,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798640100,
@@ -4226,10 +4240,17 @@
         },
         {
           "start": 1798646100,
+          "end": 1798646400,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798646400,
           "end": 1798647360,
-          "title": "30 Rock",
-          "year": 2006,
-          "url": "https://ontv.al/epg/stinet/30-rock"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798647360,
@@ -5613,7 +5634,7 @@
         {
           "start": 1798626300,
           "end": 1798632300,
-          "title": "Scoop",
+          "title": "Një Intervistë Ekskluzive",
           "year": 2024,
           "url": null
         },
