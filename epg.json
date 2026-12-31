@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-31T16:40:14+00:00",
-  "generated_at_unix": 1798735214,
+  "generated_at": "2026-12-31T22:16:52+00:00",
+  "generated_at_unix": 1798755412,
   "channels": [
     {
       "id": "3-plus",
@@ -740,13 +740,13 @@
         },
         {
           "start": 1798744860,
-          "end": 1798750740,
+          "end": 1798750800,
           "title": "Where Hope Grows",
           "year": 2014,
           "url": null
         },
         {
-          "start": 1798750740,
+          "start": 1798750800,
           "end": 1798757520,
           "title": "Hick",
           "year": 2011,
@@ -754,7 +754,7 @@
         },
         {
           "start": 1798757520,
-          "end": 1798768860,
+          "end": 1798768920,
           "title": "Happy New Year",
           "year": 2014,
           "url": null
@@ -4192,9 +4192,9 @@
         {
           "start": 1798722900,
           "end": 1798725600,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798725600,
@@ -4212,10 +4212,17 @@
         },
         {
           "start": 1798732200,
+          "end": 1798732800,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798732800,
           "end": 1798733460,
-          "title": "30 Rock",
-          "year": 2006,
-          "url": "https://ontv.al/epg/stinet/30-rock"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798733460,
