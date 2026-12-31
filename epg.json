@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-31T01:15:42+00:00",
-  "generated_at_unix": 1798679742,
+  "generated_at": "2026-12-31T08:26:20+00:00",
+  "generated_at_unix": 1798705580,
   "channels": [
     {
       "id": "3-plus",
@@ -16,13 +16,6 @@
           "title": "S0E32 - Innocence",
           "year": 2021,
           "url": "https://ontv.al/epg/3-plus/innocence"
-        },
-        {
-          "start": 1798672200,
-          "end": 1798675200,
-          "title": "S0E30 - Orphans of a Nation",
-          "year": 2019,
-          "url": "https://ontv.al/epg/3-plus/orphans-of-a-nation"
         },
         {
           "start": 1798675200,
@@ -271,20 +264,20 @@
         },
         {
           "start": 1798691400,
-          "end": 1798699560,
+          "end": 1798699500,
           "title": "The Duchess of Langeais",
           "year": 2007,
           "url": null
         },
         {
-          "start": 1798699560,
-          "end": 1798706700,
+          "start": 1798699500,
+          "end": 1798706640,
           "title": "The Fever",
           "year": 2005,
           "url": null
         },
         {
-          "start": 1798706700,
+          "start": 1798706640,
           "end": 1798714200,
           "title": "The Guernsey Literary and Potato Peel Pie Society",
           "year": 2018,
@@ -292,20 +285,20 @@
         },
         {
           "start": 1798714200,
-          "end": 1798721100,
+          "end": 1798721040,
           "title": "The French Minister",
           "year": 2013,
           "url": null
         },
         {
-          "start": 1798721100,
-          "end": 1798727400,
+          "start": 1798721040,
+          "end": 1798727340,
           "title": "Loving Only You",
           "year": 2015,
           "url": null
         },
         {
-          "start": 1798727400,
+          "start": 1798727340,
           "end": 1798733100,
           "title": "Stork Day",
           "year": 2004,
@@ -320,23 +313,30 @@
         },
         {
           "start": 1798739700,
-          "end": 1798747200,
+          "end": 1798747140,
           "title": "Blame Freud",
           "year": 2014,
           "url": null
         },
         {
-          "start": 1798747200,
-          "end": 1798752900,
+          "start": 1798747140,
+          "end": 1798752840,
           "title": "Happy Family",
           "year": 2010,
           "url": null
         },
         {
-          "start": 1798752900,
-          "end": 1798758000,
+          "start": 1798752840,
+          "end": 1798757940,
           "title": "The House",
           "year": 2024,
+          "url": null
+        },
+        {
+          "start": 1798757940,
+          "end": 1798763340,
+          "title": "Se son rose",
+          "year": 2018,
           "url": null
         }
       ]
@@ -474,13 +474,13 @@
         },
         {
           "start": 1798678860,
-          "end": 1798684800,
+          "end": 1798684860,
           "title": "Boyka: Undisputed",
           "year": 2016,
           "url": null
         },
         {
-          "start": 1798684800,
+          "start": 1798684860,
           "end": 1798687500,
           "title": "Loki",
           "year": 2021,
@@ -495,13 +495,13 @@
         },
         {
           "start": 1798693800,
-          "end": 1798699500,
+          "end": 1798699560,
           "title": "We Can Be Heroes",
           "year": 2020,
           "url": null
         },
         {
-          "start": 1798699500,
+          "start": 1798699560,
           "end": 1798706400,
           "title": "Indiana Jones and the Raiders of the Lost Ark",
           "year": 1981,
@@ -523,13 +523,13 @@
         },
         {
           "start": 1798720500,
-          "end": 1798726440,
+          "end": 1798726500,
           "title": "Last Seen Alive",
           "year": 2022,
           "url": null
         },
         {
-          "start": 1798726440,
+          "start": 1798726500,
           "end": 1798733100,
           "title": "Doctor Strange",
           "year": 2016,
@@ -544,13 +544,13 @@
         },
         {
           "start": 1798741200,
-          "end": 1798747140,
+          "end": 1798747200,
           "title": "Detective Knight: Redemption",
           "year": 2022,
           "url": "https://ontv.al/epg/film-aksion/detective-knight-redemption"
         },
         {
-          "start": 1798747140,
+          "start": 1798747200,
           "end": 1798755540,
           "title": "Maze Runner: The Death Cure",
           "year": 2018,
@@ -684,13 +684,13 @@
         },
         {
           "start": 1798684320,
-          "end": 1798690980,
+          "end": 1798690920,
           "title": "Tumbledown",
           "year": 2015,
           "url": null
         },
         {
-          "start": 1798690980,
+          "start": 1798690920,
           "end": 1798696080,
           "title": "Made in Malta",
           "year": 2019,
@@ -698,13 +698,13 @@
         },
         {
           "start": 1798696080,
-          "end": 1798702980,
+          "end": 1798702920,
           "title": "The Free World",
           "year": 2016,
           "url": null
         },
         {
-          "start": 1798702980,
+          "start": 1798702920,
           "end": 1798709700,
           "title": "Christmas in Mississippi",
           "year": 2017,
@@ -719,13 +719,13 @@
         },
         {
           "start": 1798716600,
-          "end": 1798723860,
+          "end": 1798723800,
           "title": "White Irish Drinkers",
           "year": 2010,
           "url": null
         },
         {
-          "start": 1798723860,
+          "start": 1798723800,
           "end": 1798731660,
           "title": "Sylvie’s Love",
           "year": 2020,
@@ -740,28 +740,28 @@
         },
         {
           "start": 1798737300,
-          "end": 1798744920,
+          "end": 1798744860,
           "title": "Where Hands Touch",
           "year": 2018,
           "url": null
         },
         {
-          "start": 1798744920,
-          "end": 1798750800,
+          "start": 1798744860,
+          "end": 1798750740,
           "title": "Where Hope Grows",
           "year": 2014,
           "url": null
         },
         {
-          "start": 1798750800,
-          "end": 1798757580,
+          "start": 1798750740,
+          "end": 1798757520,
           "title": "Hick",
           "year": 2011,
           "url": null
         },
         {
-          "start": 1798757580,
-          "end": 1798768920,
+          "start": 1798757520,
+          "end": 1798768860,
           "title": "Happy New Year",
           "year": 2014,
           "url": null
@@ -922,13 +922,13 @@
         },
         {
           "start": 1798706400,
-          "end": 1798712100,
+          "end": 1798712160,
           "title": "Pee-wee’s Big Holiday",
           "year": 2016,
           "url": null
         },
         {
-          "start": 1798712100,
+          "start": 1798712160,
           "end": 1798718100,
           "title": "The Wrong Missy",
           "year": 2020,
@@ -957,13 +957,13 @@
         },
         {
           "start": 1798736700,
-          "end": 1798742400,
+          "end": 1798742460,
           "title": "About My Father",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798742400,
+          "start": 1798742460,
           "end": 1798749000,
           "title": "Coming 2 America",
           "year": 2021,
@@ -1006,13 +1006,13 @@
         },
         {
           "start": 1798682640,
-          "end": 1798689900,
+          "end": 1798689840,
           "title": "Smile",
           "year": 2022,
           "url": "https://ontv.al/epg/film-thriller/smile"
         },
         {
-          "start": 1798689900,
+          "start": 1798689840,
           "end": 1798695900,
           "title": "Return to Silent Hill",
           "year": 2026,
@@ -1034,13 +1034,13 @@
         },
         {
           "start": 1798709400,
-          "end": 1798716300,
+          "end": 1798716240,
           "title": "The Omen",
           "year": 2006,
           "url": null
         },
         {
-          "start": 1798716300,
+          "start": 1798716240,
           "end": 1798722900,
           "title": "Perfect Stranger",
           "year": 2007,
@@ -1048,27 +1048,27 @@
         },
         {
           "start": 1798722900,
-          "end": 1798729500,
+          "end": 1798729440,
           "title": "Beirut",
           "year": 2018,
           "url": null
         },
         {
-          "start": 1798729500,
-          "end": 1798736100,
+          "start": 1798729440,
+          "end": 1798736040,
           "title": "Lonely Hearts",
           "year": 2006,
           "url": null
         },
         {
-          "start": 1798736100,
-          "end": 1798743000,
+          "start": 1798736040,
+          "end": 1798742940,
           "title": "The Finest Hours",
           "year": 2016,
           "url": null
         },
         {
-          "start": 1798743000,
+          "start": 1798742940,
           "end": 1798747800,
           "title": "Breaking Surface",
           "year": 2020,
@@ -1083,7 +1083,7 @@
         },
         {
           "start": 1798754400,
-          "end": 1798761660,
+          "end": 1798761600,
           "title": "Prometheus",
           "year": 2012,
           "url": null
@@ -2076,13 +2076,6 @@
           "url": "https://ontv.al/epg/novelas/mujer-comprada"
         },
         {
-          "start": 1798672200,
-          "end": 1798675200,
-          "title": "S0E11 - Fati",
-          "year": 2023,
-          "url": "https://ontv.al/epg/novelas/fati"
-        },
-        {
           "start": 1798675200,
           "end": 1798677600,
           "title": "S0E165 - Italian Bride",
@@ -2325,14 +2318,14 @@
           "end": 1798702800,
           "title": "Sixty Minutes",
           "year": 2024,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/sixty-minutes"
         },
         {
           "start": 1798702800,
           "end": 1798707600,
           "title": "Legend of Hawes",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/legend-of-hawes"
         },
         {
           "start": 1798707600,
@@ -2353,21 +2346,21 @@
           "end": 1798725240,
           "title": "The Apology",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/the-apology"
         },
         {
           "start": 1798725240,
           "end": 1798731780,
           "title": "What’s Love Got to Do with It?",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/whats-love-got-to-do-with-it"
         },
         {
           "start": 1798731780,
           "end": 1798737900,
           "title": "Elementos",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/elementos"
         },
         {
           "start": 1798737900,
@@ -2479,14 +2472,14 @@
           "end": 1798746000,
           "title": "Sixty Minutes",
           "year": 2024,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/sixty-minutes"
         },
         {
           "start": 1798746000,
           "end": 1798750800,
           "title": "Legend of Hawes",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/legend-of-hawes"
         },
         {
           "start": 1798750800,
@@ -2591,14 +2584,14 @@
           "end": 1798745160,
           "title": "After Yang",
           "year": 2021,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/after-yang"
         },
         {
           "start": 1798745160,
           "end": 1798750800,
           "title": "Hypnotic",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/hypnotic"
         },
         {
           "start": 1798750800,
@@ -2696,14 +2689,14 @@
           "end": 1798745700,
           "title": "Athena",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/athena"
         },
         {
           "start": 1798745700,
           "end": 1798750800,
           "title": "Dissonance",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/dissonance"
         },
         {
           "start": 1798750800,
@@ -2732,13 +2725,6 @@
           "title": "The Ultimatum: Marry or Move On",
           "year": 2022,
           "url": "https://ontv.al/epg/prime-tv/the-ultimatum-marry-or-move-on"
-        },
-        {
-          "start": 1798674720,
-          "end": 1798675200,
-          "title": "Promo & Publicitet",
-          "year": null,
-          "url": "https://ontv.al/epg/prime-tv/promo-publicitet"
         },
         {
           "start": 1798675200,
@@ -3914,7 +3900,7 @@
           "end": 1798672200,
           "title": "Red Planet",
           "year": 2000,
-          "url": null
+          "url": "https://ontv.al/epg/star-movies/red-planet"
         },
         {
           "start": 1798672200,
@@ -4058,10 +4044,17 @@
         },
         {
           "start": 1798677900,
+          "end": 1798678800,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798678800,
           "end": 1798680480,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798680480,
@@ -4404,7 +4397,7 @@
           "end": 1798737300,
           "title": "Në pyjet me borë ka jetë",
           "year": 1978,
-          "url": null
+          "url": "https://ontv.al/epg/t-hd/ne-pyjet-me-bore-ka-jete"
         },
         {
           "start": 1798737300,
@@ -4425,7 +4418,7 @@
           "end": 1798747200,
           "title": "Even so",
           "year": 1989,
-          "url": null
+          "url": "https://ontv.al/epg/t-hd/even-so"
         },
         {
           "start": 1798747200,
@@ -4439,7 +4432,7 @@
           "end": 1798761600,
           "title": "100 vjet shteti me i lumtur ne Shqiperi",
           "year": null,
-          "url": null
+          "url": "https://ontv.al/epg/t-hd/100-vjet-shteti-me-i-lumtur-ne-shqiperi"
         }
       ]
     },
@@ -4621,7 +4614,7 @@
           "end": 1798723200,
           "title": "It Happened to Jane",
           "year": 1959,
-          "url": null
+          "url": "https://ontv.al/epg/tring-classics/it-happened-to-jane"
         },
         {
           "start": 1798723200,
@@ -4670,7 +4663,7 @@
           "end": 1798677300,
           "title": "Faster",
           "year": 2010,
-          "url": null
+          "url": "https://ontv.al/epg/tring-collection/faster"
         },
         {
           "start": 1798677300,
@@ -4957,7 +4950,7 @@
           "end": 1798737600,
           "title": "Tiny Christmas",
           "year": 2017,
-          "url": null
+          "url": "https://ontv.al/epg/tring-family/tiny-christmas"
         },
         {
           "start": 1798737600,
@@ -5658,13 +5651,6 @@
           "title": "S0E20 - Benim Adim Melek",
           "year": 2019,
           "url": "https://ontv.al/epg/turkish-stories/benim-adim-melek"
-        },
-        {
-          "start": 1798672800,
-          "end": 1798675200,
-          "title": "S0E22 - Kördügüm",
-          "year": 2016,
-          "url": "https://ontv.al/epg/turkish-stories/kordugum"
         },
         {
           "start": 1798675200,
