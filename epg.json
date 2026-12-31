@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2026-12-31T08:26:20+00:00",
-  "generated_at_unix": 1798705580,
+  "generated_at": "2026-12-31T15:47:16+00:00",
+  "generated_at_unix": 1798732036,
   "channels": [
     {
       "id": "3-plus",
@@ -313,30 +313,23 @@
         },
         {
           "start": 1798739700,
-          "end": 1798747140,
+          "end": 1798747200,
           "title": "Blame Freud",
           "year": 2014,
           "url": null
         },
         {
-          "start": 1798747140,
-          "end": 1798752840,
+          "start": 1798747200,
+          "end": 1798752900,
           "title": "Happy Family",
           "year": 2010,
           "url": null
         },
         {
-          "start": 1798752840,
-          "end": 1798757940,
+          "start": 1798752900,
+          "end": 1798758000,
           "title": "The House",
           "year": 2024,
-          "url": null
-        },
-        {
-          "start": 1798757940,
-          "end": 1798763340,
-          "title": "Se son rose",
-          "year": 2018,
           "url": null
         }
       ]
@@ -376,20 +369,20 @@
         },
         {
           "start": 1798695540,
-          "end": 1798702800,
+          "end": 1798702740,
           "title": "Secretariat",
           "year": 2010,
           "url": null
         },
         {
-          "start": 1798702800,
-          "end": 1798704600,
+          "start": 1798702740,
+          "end": 1798704540,
           "title": "County Hospital",
           "year": 1932,
           "url": null
         },
         {
-          "start": 1798704600,
+          "start": 1798704540,
           "end": 1798710000,
           "title": "Santa Buddies",
           "year": 2009,
@@ -418,20 +411,20 @@
         },
         {
           "start": 1798729500,
-          "end": 1798735800,
+          "end": 1798735740,
           "title": "Shall We Dance?",
           "year": 2004,
           "url": null
         },
         {
-          "start": 1798735800,
-          "end": 1798741800,
+          "start": 1798735740,
+          "end": 1798741740,
           "title": "My Big Fat Greek Wedding",
           "year": 2002,
           "url": null
         },
         {
-          "start": 1798741800,
+          "start": 1798741740,
           "end": 1798747140,
           "title": "Liar Liar",
           "year": 1997,
@@ -614,13 +607,13 @@
         },
         {
           "start": 1798711500,
-          "end": 1798719000,
+          "end": 1798718940,
           "title": "White Christmas",
           "year": 1954,
           "url": null
         },
         {
-          "start": 1798719000,
+          "start": 1798718940,
           "end": 1798726200,
           "title": "Sabrina",
           "year": 1954,
@@ -817,13 +810,13 @@
         },
         {
           "start": 1798707600,
-          "end": 1798713900,
+          "end": 1798713960,
           "title": "The Christmas Chronicles",
           "year": 2018,
           "url": null
         },
         {
-          "start": 1798713900,
+          "start": 1798713960,
           "end": 1798720500,
           "title": "The Children’s Train",
           "year": 2024,
@@ -838,13 +831,13 @@
         },
         {
           "start": 1798726500,
-          "end": 1798734000,
+          "end": 1798734060,
           "title": "Red One",
           "year": 2024,
           "url": null
         },
         {
-          "start": 1798734000,
+          "start": 1798734060,
           "end": 1798739700,
           "title": "Buen Camino",
           "year": 2025,
@@ -866,7 +859,7 @@
         },
         {
           "start": 1798756800,
-          "end": 1798764000,
+          "end": 1798764060,
           "title": "The Wrecking Crew",
           "year": 2026,
           "url": null
@@ -1118,27 +1111,27 @@
         },
         {
           "start": 1798689600,
-          "end": 1798696800,
+          "end": 1798696740,
           "title": "Mutiny",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/mutiny"
         },
         {
-          "start": 1798696800,
-          "end": 1798703100,
+          "start": 1798696740,
+          "end": 1798703040,
           "title": "Runner",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/runner"
         },
         {
-          "start": 1798703100,
-          "end": 1798710300,
+          "start": 1798703040,
+          "end": 1798710240,
           "title": "The Mongoose",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/the-mongoose"
         },
         {
-          "start": 1798710300,
+          "start": 1798710240,
           "end": 1798716600,
           "title": "Minions & Monsters",
           "year": 2026,
@@ -4114,10 +4107,17 @@
         },
         {
           "start": 1798698900,
+          "end": 1798700400,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798700400,
           "end": 1798701480,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798701480,
@@ -4156,10 +4156,17 @@
         },
         {
           "start": 1798713600,
+          "end": 1798714800,
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798714800,
           "end": 1798714860,
-          "title": "Schitt’s Creek",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/schitts-creek"
+          "title": "Unknown show",
+          "year": 2026,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798714860,
@@ -4373,20 +4380,20 @@
         },
         {
           "start": 1798717500,
-          "end": 1798722000,
+          "end": 1798721940,
           "title": "Dollia e dasmës sime",
           "year": 1978,
           "url": "https://ontv.al/epg/t-hd/dollia-e-dasmes-sime"
         },
         {
-          "start": 1798722000,
-          "end": 1798727100,
+          "start": 1798721940,
+          "end": 1798727040,
           "title": "Endless Words",
           "year": 1986,
           "url": "https://ontv.al/epg/t-hd/endless-words"
         },
         {
-          "start": 1798727100,
+          "start": 1798727040,
           "end": 1798731900,
           "title": "Kur hiqen maskat",
           "year": 1975,
@@ -4394,13 +4401,13 @@
         },
         {
           "start": 1798731900,
-          "end": 1798737300,
+          "end": 1798737240,
           "title": "Në pyjet me borë ka jetë",
           "year": 1978,
           "url": "https://ontv.al/epg/t-hd/ne-pyjet-me-bore-ka-jete"
         },
         {
-          "start": 1798737300,
+          "start": 1798737240,
           "end": 1798739520,
           "title": "Albania Road Trip",
           "year": null,
@@ -4408,13 +4415,13 @@
         },
         {
           "start": 1798739520,
-          "end": 1798742100,
+          "end": 1798742040,
           "title": "Albania Road Trip",
           "year": null,
           "url": null
         },
         {
-          "start": 1798742100,
+          "start": 1798742040,
           "end": 1798747200,
           "title": "Even so",
           "year": 1989,
@@ -4422,14 +4429,14 @@
         },
         {
           "start": 1798747200,
-          "end": 1798755600,
+          "end": 1798755540,
           "title": "Olen Cesari and Internacional Clandestine Orchestra",
           "year": 2025,
           "url": null
         },
         {
-          "start": 1798755600,
-          "end": 1798761600,
+          "start": 1798755540,
+          "end": 1798761540,
           "title": "100 vjet shteti me i lumtur ne Shqiperi",
           "year": null,
           "url": "https://ontv.al/epg/t-hd/100-vjet-shteti-me-i-lumtur-ne-shqiperi"
@@ -5892,20 +5899,20 @@
         },
         {
           "start": 1798695540,
-          "end": 1798702800,
+          "end": 1798702740,
           "title": "Secretariat",
           "year": 2010,
           "url": null
         },
         {
-          "start": 1798702800,
-          "end": 1798704600,
+          "start": 1798702740,
+          "end": 1798704540,
           "title": "County Hospital",
           "year": 1932,
           "url": null
         },
         {
-          "start": 1798704600,
+          "start": 1798704540,
           "end": 1798710000,
           "title": "Santa Buddies",
           "year": 2009,
@@ -5934,20 +5941,20 @@
         },
         {
           "start": 1798729500,
-          "end": 1798735800,
+          "end": 1798735740,
           "title": "Shall We Dance?",
           "year": 2004,
           "url": null
         },
         {
-          "start": 1798735800,
-          "end": 1798741800,
+          "start": 1798735740,
+          "end": 1798741740,
           "title": "My Big Fat Greek Wedding",
           "year": 2002,
           "url": null
         },
         {
-          "start": 1798741800,
+          "start": 1798741740,
           "end": 1798747140,
           "title": "Liar Liar",
           "year": 1997,
@@ -6004,20 +6011,20 @@
         },
         {
           "start": 1798695540,
-          "end": 1798702800,
+          "end": 1798702740,
           "title": "Secretariat",
           "year": 2010,
           "url": null
         },
         {
-          "start": 1798702800,
-          "end": 1798704600,
+          "start": 1798702740,
+          "end": 1798704540,
           "title": "County Hospital",
           "year": 1932,
           "url": null
         },
         {
-          "start": 1798704600,
+          "start": 1798704540,
           "end": 1798710000,
           "title": "Santa Buddies",
           "year": 2009,
@@ -6046,20 +6053,20 @@
         },
         {
           "start": 1798729500,
-          "end": 1798735800,
+          "end": 1798735740,
           "title": "Shall We Dance?",
           "year": 2004,
           "url": null
         },
         {
-          "start": 1798735800,
-          "end": 1798741800,
+          "start": 1798735740,
+          "end": 1798741740,
           "title": "My Big Fat Greek Wedding",
           "year": 2002,
           "url": null
         },
         {
-          "start": 1798741800,
+          "start": 1798741740,
           "end": 1798747140,
           "title": "Liar Liar",
           "year": 1997,
