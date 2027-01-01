@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2027-01-01T03:03:27+00:00",
-  "generated_at_unix": 1798772607,
+  "generated_at": "2027-01-01T11:08:55+00:00",
+  "generated_at_unix": 1798801735,
   "channels": [
     {
       "id": "3-plus",
@@ -547,7 +547,7 @@
           "end": 1798842000,
           "title": "Alienoid",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/film-aksion/alienoid"
         },
         {
           "start": 1798842000,
@@ -750,7 +750,7 @@
           "end": 1798844880,
           "title": "Minamata",
           "year": 2020,
-          "url": null
+          "url": "https://ontv.al/epg/film-drame/minamata"
         }
       ]
     },
@@ -841,7 +841,7 @@
           "end": 1798842240,
           "title": "He-Man and the Masters of the Universe",
           "year": 2026,
-          "url": null
+          "url": "https://ontv.al/epg/film-hits-hd/he-man-and-the-masters-of-the-universe"
         },
         {
           "start": 1798842240,
@@ -963,13 +963,6 @@
       "url": "https://ontv.al/epg/film-thriller",
       "programmes": [
         {
-          "start": 1798754400,
-          "end": 1798761600,
-          "title": "Prometheus",
-          "year": 2012,
-          "url": null
-        },
-        {
           "start": 1798761600,
           "end": 1798769400,
           "title": "Underworld",
@@ -978,20 +971,20 @@
         },
         {
           "start": 1798769400,
-          "end": 1798776600,
+          "end": 1798776540,
           "title": "The Counsellor",
           "year": 2013,
           "url": null
         },
         {
-          "start": 1798776600,
-          "end": 1798780800,
+          "start": 1798776540,
+          "end": 1798780740,
           "title": "A Monster with a Thousand Heads",
           "year": 2015,
           "url": null
         },
         {
-          "start": 1798780800,
+          "start": 1798780740,
           "end": 1798787400,
           "title": "Super 8",
           "year": 2011,
@@ -1006,13 +999,13 @@
         },
         {
           "start": 1798794240,
-          "end": 1798800660,
+          "end": 1798800600,
           "title": "Five Nights at Freddy’s",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798800660,
+          "start": 1798800600,
           "end": 1798807500,
           "title": "Crooked House",
           "year": 2017,
@@ -1027,20 +1020,20 @@
         },
         {
           "start": 1798814400,
-          "end": 1798821600,
+          "end": 1798821540,
           "title": "The Company You Keep",
           "year": 2012,
           "url": null
         },
         {
-          "start": 1798821600,
-          "end": 1798827960,
+          "start": 1798821540,
+          "end": 1798827900,
           "title": "The Limehouse Golem",
           "year": 2016,
           "url": null
         },
         {
-          "start": 1798827960,
+          "start": 1798827900,
           "end": 1798834500,
           "title": "Wicker Park",
           "year": 2004,
@@ -1048,13 +1041,13 @@
         },
         {
           "start": 1798834500,
-          "end": 1798840200,
+          "end": 1798840140,
           "title": "57 Seconds",
           "year": 2023,
           "url": "https://ontv.al/epg/film-thriller/57-seconds"
         },
         {
-          "start": 1798840200,
+          "start": 1798840140,
           "end": 1798848000,
           "title": "The Equalizer",
           "year": 2014,
@@ -1164,13 +1157,6 @@
           "title": "S0E73 - Price of Passion",
           "year": 2017,
           "url": "https://ontv.al/epg/kanald-drama/price-of-passion"
-        },
-        {
-          "start": 1798758600,
-          "end": 1798761600,
-          "title": "S0E193 - For My Son",
-          "year": null,
-          "url": "https://ontv.al/epg/kanald-drama/for-my-son"
         },
         {
           "start": 1798761600,
@@ -1961,7 +1947,7 @@
           "end": 1798811640,
           "title": "Girl in the Basement",
           "year": 2021,
-          "url": null
+          "url": "https://ontv.al/epg/kino-3/girl-in-the-basement"
         },
         {
           "start": 1798811640,
@@ -2402,14 +2388,14 @@
           "end": 1798788120,
           "title": "Smile",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/smile"
         },
         {
           "start": 1798788120,
           "end": 1798794000,
           "title": "80 for Brady",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/80-for-brady"
         },
         {
           "start": 1798794000,
@@ -2430,21 +2416,21 @@
           "end": 1798812960,
           "title": "Death Pursuit",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/death-pursuit"
         },
         {
           "start": 1798812960,
           "end": 1798819080,
           "title": "Role Play",
           "year": 2024,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/role-play"
         },
         {
           "start": 1798819080,
           "end": 1798825560,
           "title": "Weird: The Al Yankovic Story",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/weird-the-al-yankovic-story"
         },
         {
           "start": 1798825560,
@@ -2563,14 +2549,14 @@
           "end": 1798831320,
           "title": "Smile",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/smile"
         },
         {
           "start": 1798831320,
           "end": 1798837200,
           "title": "80 for Brady",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/80-for-brady"
         },
         {
           "start": 1798837200,
@@ -2675,14 +2661,14 @@
           "end": 1798830900,
           "title": "Enola Holmes 2",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/enola-holmes-2"
         },
         {
           "start": 1798830900,
           "end": 1798837200,
           "title": "A Man of Action",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/a-man-of-action"
         },
         {
           "start": 1798837200,
@@ -2787,14 +2773,14 @@
           "end": 1798831560,
           "title": "After Yang",
           "year": 2021,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/after-yang"
         },
         {
           "start": 1798831560,
           "end": 1798837200,
           "title": "Hypnotic",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/hypnotic"
         },
         {
           "start": 1798837200,
@@ -2816,13 +2802,6 @@
           "title": "Beast Games",
           "year": 2024,
           "url": "https://ontv.al/epg/prime-tv/beast-games-2"
-        },
-        {
-          "start": 1798761120,
-          "end": 1798761600,
-          "title": "Promo & Publicitet",
-          "year": null,
-          "url": "https://ontv.al/epg/prime-tv/promo-publicitet"
         },
         {
           "start": 1798761600,
@@ -4233,10 +4212,17 @@
         },
         {
           "start": 1798789800,
+          "end": 1798790400,
+          "title": "Unknown show",
+          "year": 2027,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798790400,
           "end": 1798791000,
-          "title": "30 Rock",
-          "year": 2006,
-          "url": "https://ontv.al/epg/stinet/30-rock"
+          "title": "Unknown show",
+          "year": 2027,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798791000,
@@ -4481,14 +4467,14 @@
           "end": 1798822200,
           "title": "Rikthimi i Dallendysheve",
           "year": null,
-          "url": null
+          "url": "https://ontv.al/epg/t-hd/rikthimi-i-dallendysheve"
         },
         {
           "start": 1798822200,
           "end": 1798824060,
           "title": "Rikthimi i Dallendysheve",
           "year": null,
-          "url": null
+          "url": "https://ontv.al/epg/t-hd/rikthimi-i-dallendysheve"
         },
         {
           "start": 1798824060,
@@ -4516,7 +4502,7 @@
           "end": 1798839300,
           "title": "A Tale from the Past",
           "year": 1987,
-          "url": null
+          "url": "https://ontv.al/epg/t-hd/a-tale-from-the-past"
         },
         {
           "start": 1798839300,
@@ -4952,13 +4938,6 @@
       "name": "Tring Family",
       "url": "https://ontv.al/epg/tring-family",
       "programmes": [
-        {
-          "start": 1798755300,
-          "end": 1798761600,
-          "title": "The Christmas Chronicles: Part Two",
-          "year": 2020,
-          "url": null
-        },
         {
           "start": 1798761600,
           "end": 1798769100,
@@ -5728,13 +5707,6 @@
           "title": "S0E21 - Benim Adim Melek",
           "year": 2019,
           "url": "https://ontv.al/epg/turkish-stories/benim-adim-melek"
-        },
-        {
-          "start": 1798758900,
-          "end": 1798761600,
-          "title": "S0E23 - Kördügüm",
-          "year": 2016,
-          "url": "https://ontv.al/epg/turkish-stories/kordugum"
         },
         {
           "start": 1798761600,
