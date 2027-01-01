@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "update_epg.py"
+      - "movie_channels.json"
       - ".github/workflows/update-epg.yml"
   workflow_dispatch:
   schedule:
@@ -16,13 +17,13 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch OnTV EPG
+      - name: Fetch EPG (OnTV + Sky Italia + Telemach/MTS + Movistar+/MEO)
         run: python update_epg.py
       - name: Commit snapshot if changed
         run: |
