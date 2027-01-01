@@ -1,0 +1,35 @@
+name: Refresh Albanian EPG
+on:
+  push:
+    branches: [main]
+    paths:
+      - "update_epg.py"
+      - "movie_channels.json"
+      - ".github/workflows/update-epg.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: refresh-albanian-epg
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch EPG (OnTV + Sky Italia + Telemach/MTS + Movistar+/MEO)
+        run: python update_epg.py
+      - name: Commit snapshot if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.json title_cache.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update EPG snapshot"
+          git push
