@@ -1,0 +1,629 @@
+{
+  "_comment": "ENGLISH ONLY: enabled_sources below lists only 'ontv' (OnTV Albania English listings, DigitAlb bouquet on Eutelsat 16E). The sky-it / movistar-plus / meo-pt / telemach-ba / mts-rs sections are kept for reference but DISABLED - their programme titles are Italian / Spanish / Portuguese / Serbian-Croatian, so they are not fetched and not written to epg.json. To opt a source back in, add its key to enabled_sources.",
+  "enabled_sources": [
+    "ontv"
+  ],
+  "sky_it": {
+    "_comment": "Hotbird 13E / Sky Italia. Every channel in the Sky API 'Cinema' category is taken automatically (so seasonal pop-ups like Sky Cinema Christmas / Rocky Collection appear on their own). extra_ids adds FTA/other movie channels carried by the same Sky guide API: 6608 Rai Movie, 6624 La7 Cinema, 11342 27Twentyseven, 11889 Sky Adventure.",
+    "extra_ids": [
+      6608,
+      6624,
+      11342,
+      11889
+    ],
+    "aliases": {
+      "sky-cinema-uno": [
+        "SkyCinemaUno"
+      ],
+      "sky-cinema-uno-24": [
+        "Sky Cinema Uno +24 HD"
+      ],
+      "rai-movie": [
+        "Rai Movie HD"
+      ],
+      "cine34": [
+        "Cine34 HD"
+      ],
+      "iris": [
+        "Iris HD"
+      ],
+      "la7cinema": [
+        "La7 Cinema",
+        "LA7CINEMA"
+      ]
+    }
+  },
+  "movistar_plus": {
+    "_comment": "Hispasat 30W / Movistar Plus+ movie channels (code = CodCadenaTv).",
+    "channels": [
+      {
+        "code": "MV1",
+        "name": "M+ Estrenos",
+        "slug": "m-plus-estrenos",
+        "aliases": [
+          "Movistar Estrenos",
+          "Canal+ Estrenos"
+        ]
+      },
+      {
+        "code": "MHITS",
+        "name": "M+ Hits",
+        "slug": "m-plus-hits",
+        "aliases": [
+          "Movistar Hits"
+        ]
+      },
+      {
+        "code": "MORIG",
+        "name": "M+ Originales",
+        "slug": "m-plus-originales",
+        "aliases": [
+          "Movistar Originales"
+        ]
+      },
+      {
+        "code": "MCLAS",
+        "name": "M+ Clásicos",
+        "slug": "m-plus-clasicos",
+        "aliases": [
+          "Movistar Clasicos"
+        ]
+      },
+      {
+        "code": "CPACCI",
+        "name": "M+ Acción",
+        "slug": "m-plus-accion",
+        "aliases": [
+          "Movistar Accion"
+        ]
+      },
+      {
+        "code": "CPCOME",
+        "name": "M+ Comedia",
+        "slug": "m-plus-comedia",
+        "aliases": [
+          "Movistar Comedia"
+        ]
+      },
+      {
+        "code": "CPCOLE",
+        "name": "M+ Drama",
+        "slug": "m-plus-drama",
+        "aliases": [
+          "Movistar Drama"
+        ]
+      },
+      {
+        "code": "MINDI",
+        "name": "M+ Indie",
+        "slug": "m-plus-indie",
+        "aliases": [
+          "Movistar Indie"
+        ]
+      },
+      {
+        "code": "DCESP",
+        "name": "M+ Cine Español",
+        "slug": "m-plus-cine-espanol",
+        "aliases": [
+          "Movistar Cine Espanol"
+        ]
+      },
+      {
+        "code": "FLIX1",
+        "name": "Canal FlixOlé 1",
+        "slug": "canal-flixole-1",
+        "aliases": [
+          "FlixOle 1"
+        ]
+      },
+      {
+        "code": "FLIX2",
+        "name": "Canal FlixOlé 2",
+        "slug": "canal-flixole-2",
+        "aliases": [
+          "FlixOle 2"
+        ]
+      }
+    ]
+  },
+  "meo": {
+    "_comment": "Hispasat 30W / MEO (Portugal) movie channels (call = callLetter). TV Cine is the NOS/MEO movie bouquet on Hispasat.",
+    "channels": [
+      {
+        "call": "TVCTOPH",
+        "name": "TVCine Top HD",
+        "slug": "tvcine-top",
+        "aliases": [
+          "TV Cine Top"
+        ]
+      },
+      {
+        "call": "TVCACTH",
+        "name": "TVCine Action HD",
+        "slug": "tvcine-action",
+        "aliases": [
+          "TV Cine Action"
+        ]
+      },
+      {
+        "call": "TVCEDIH",
+        "name": "TVCine Edition HD",
+        "slug": "tvcine-edition",
+        "aliases": [
+          "TV Cine Edition"
+        ]
+      },
+      {
+        "call": "TVCEMOH",
+        "name": "TVCine Emotion HD",
+        "slug": "tvcine-emotion",
+        "aliases": [
+          "TV Cine Emotion"
+        ]
+      },
+      {
+        "call": "AXNMHD",
+        "name": "AXN Movies HD",
+        "slug": "axn-movies",
+        "aliases": [
+          "AXN Movies"
+        ]
+      },
+      {
+        "call": "CINEHD",
+        "name": "Cinemundo",
+        "slug": "cinemundo",
+        "aliases": [
+          "Canal Cinemundo"
+        ]
+      },
+      {
+        "call": "STARMOV",
+        "name": "STAR Movies",
+        "slug": "star-movies-pt",
+        "aliases": [
+          "Star Movies Portugal"
+        ]
+      }
+    ]
+  },
+  "telemach_ba": {
+    "_comment": "Eutelsat 16E movie channels carried on Total TV / Telemach (BA feed ids). Covers CineStar TV, Pink, FilmBox, HBO/Cinemax Adria, Viasat Kino and STAR Movies as broadcast on 16E.",
+    "channels": [
+      {
+        "id": 283,
+        "name": "CineStar TV 1 HD",
+        "slug": "cinestar-tv-1",
+        "aliases": [
+          "CineStar TV 1",
+          "CineStar TV"
+        ]
+      },
+      {
+        "id": 777,
+        "name": "CineStar TV 2 HD",
+        "slug": "cinestar-tv-2",
+        "aliases": [
+          "CineStar TV 2"
+        ]
+      },
+      {
+        "id": 1833,
+        "name": "CineStar TV Premiere 1 HD",
+        "slug": "cinestar-premiere-1",
+        "aliases": [
+          "CineStar Premiere HD",
+          "CineStar Premiere 1"
+        ]
+      },
+      {
+        "id": 1832,
+        "name": "CineStar TV Premiere 2 HD",
+        "slug": "cinestar-premiere-2",
+        "aliases": [
+          "CineStar Premiere 2"
+        ]
+      },
+      {
+        "id": 1845,
+        "name": "CineStar TV Fantasy HD",
+        "slug": "cinestar-fantasy",
+        "aliases": [
+          "CineStar Fantasy"
+        ]
+      },
+      {
+        "id": 1846,
+        "name": "CineStar TV Comedy & Family HD",
+        "slug": "cinestar-comedy-family",
+        "aliases": [
+          "CineStar Comedy"
+        ]
+      },
+      {
+        "id": 462,
+        "name": "CineStar TV Action HD",
+        "slug": "cinestar-action-thriller",
+        "aliases": [
+          "CineStar Action and Thriller"
+        ]
+      },
+      {
+        "id": 1477,
+        "name": "Pink Premium HD",
+        "slug": "pink-premium",
+        "aliases": [
+          "Pink Premium"
+        ]
+      },
+      {
+        "id": 1850,
+        "name": "Pink Action",
+        "slug": "pink-action",
+        "aliases": []
+      },
+      {
+        "id": 1620,
+        "name": "Pink Film",
+        "slug": "pink-film",
+        "aliases": []
+      },
+      {
+        "id": 1870,
+        "name": "Pink Movies",
+        "slug": "pink-movies",
+        "aliases": []
+      },
+      {
+        "id": 1869,
+        "name": "Pink Romance",
+        "slug": "pink-romance",
+        "aliases": []
+      },
+      {
+        "id": 1874,
+        "name": "Pink Horror",
+        "slug": "pink-horror",
+        "aliases": []
+      },
+      {
+        "id": 1871,
+        "name": "Pink Thriller",
+        "slug": "pink-thriller",
+        "aliases": []
+      },
+      {
+        "id": 1601,
+        "name": "Pink Crime & Mystery",
+        "slug": "pink-crime-mystery",
+        "aliases": []
+      },
+      {
+        "id": 1638,
+        "name": "Pink Classic",
+        "slug": "pink-classic",
+        "aliases": []
+      },
+      {
+        "id": 1838,
+        "name": "Pink Western",
+        "slug": "pink-western",
+        "aliases": []
+      },
+      {
+        "id": 1694,
+        "name": "Pink World Cinema",
+        "slug": "pink-world-cinema",
+        "aliases": []
+      },
+      {
+        "id": 1873,
+        "name": "Pink Sci-Fi & Fantasy",
+        "slug": "pink-sci-fi-fantasy",
+        "aliases": [
+          "Pink Sci-Fi and Fantasy"
+        ]
+      },
+      {
+        "id": 1868,
+        "name": "Pink Comedy",
+        "slug": "pink-comedy",
+        "aliases": []
+      },
+      {
+        "id": 1695,
+        "name": "Pink Family",
+        "slug": "pink-family",
+        "aliases": []
+      },
+      {
+        "id": 1508,
+        "name": "FilmBox Premium HD",
+        "slug": "filmbox-premium",
+        "aliases": [
+          "FilmBox Premium"
+        ]
+      },
+      {
+        "id": 1507,
+        "name": "FilmBox Extra HD",
+        "slug": "filmbox-extra",
+        "aliases": [
+          "FilmBox Extra"
+        ]
+      },
+      {
+        "id": 1522,
+        "name": "Cinemania HD",
+        "slug": "cinemania",
+        "aliases": [
+          "Cinemania TV"
+        ]
+      },
+      {
+        "id": 1840,
+        "name": "HBO HD",
+        "slug": "hbo-adria",
+        "aliases": [
+          "HBO"
+        ]
+      },
+      {
+        "id": 1841,
+        "name": "HBO 2 HD",
+        "slug": "hbo-2-adria",
+        "aliases": [
+          "HBO 2"
+        ]
+      },
+      {
+        "id": 1842,
+        "name": "HBO 3 HD",
+        "slug": "hbo-3-adria",
+        "aliases": [
+          "HBO 3"
+        ]
+      },
+      {
+        "id": 1847,
+        "name": "Cinemax HD",
+        "slug": "cinemax-adria",
+        "aliases": [
+          "Cinemax"
+        ]
+      },
+      {
+        "id": 1848,
+        "name": "Cinemax 2 HD",
+        "slug": "cinemax-2-adria",
+        "aliases": [
+          "Cinemax 2"
+        ]
+      },
+      {
+        "id": 1844,
+        "name": "Epic Drama HD",
+        "slug": "epic-drama",
+        "aliases": [
+          "Epic Drama"
+        ]
+      },
+      {
+        "id": 1831,
+        "name": "AMC HD",
+        "slug": "amc-balkans",
+        "aliases": [
+          "AMC Balkan",
+          "AMC"
+        ]
+      },
+      {
+        "id": 1837,
+        "name": "STAR Movies HD",
+        "slug": "star-movies-adria",
+        "aliases": [
+          "Star Movies HD",
+          "STAR Movies"
+        ]
+      },
+      {
+        "id": 1949,
+        "name": "Viasat Kino HD",
+        "slug": "viasat-kino",
+        "aliases": [
+          "Viasat Kino Balkan HD",
+          "Viasat Kino"
+        ]
+      }
+    ]
+  },
+  "mts_rs": {
+    "_comment": "Eutelsat 16E / MTS Serbia guide. 'channels' maps MTS product codes to canonical slugs/names so MTS entries merge with the identical Telemach BA channels (same 16E feeds). Note MTS codes filmbox_premium/extra/arthouse/stars are now broadcast as FilmBox+ Hits/Emotion/Festival/Love&Crime Adria.",
+    "channels": [
+      {
+        "code": "filmbox_premium",
+        "name": "FilmBox+ Hits Adria",
+        "slug": "filmbox-plus-hits",
+        "aliases": [
+          "Filmbox+ Hits"
+        ]
+      },
+      {
+        "code": "filmbox_extra",
+        "name": "FilmBox+ Emotion Adria",
+        "slug": "filmbox-plus-emotion",
+        "aliases": [
+          "Filmbox+ Emotion"
+        ]
+      },
+      {
+        "code": "filmbox_arthouse",
+        "name": "FilmBox+ Festival Adria",
+        "slug": "filmbox-plus-festival",
+        "aliases": [
+          "Filmbox+ Festival"
+        ]
+      },
+      {
+        "code": "filmbox_stars",
+        "name": "FilmBox+ Love & Crime Adria",
+        "slug": "filmbox-plus-love-crime",
+        "aliases": [
+          "Filmbox+ Love & Crime"
+        ]
+      },
+      {
+        "code": "cinemax",
+        "name": "Cinemax HD",
+        "slug": "cinemax-adria",
+        "aliases": [
+          "Cinemax"
+        ]
+      },
+      {
+        "code": "cinemax_2",
+        "name": "Cinemax 2 HD",
+        "slug": "cinemax-2-adria",
+        "aliases": [
+          "Cinemax 2"
+        ]
+      },
+      {
+        "code": "hbo",
+        "name": "HBO HD",
+        "slug": "hbo-adria",
+        "aliases": [
+          "HBO"
+        ]
+      },
+      {
+        "code": "hbo_2",
+        "name": "HBO 2 HD",
+        "slug": "hbo-2-adria",
+        "aliases": [
+          "HBO 2"
+        ]
+      },
+      {
+        "code": "hbo_3",
+        "name": "HBO 3 HD",
+        "slug": "hbo-3-adria",
+        "aliases": [
+          "HBO 3"
+        ]
+      },
+      {
+        "code": "amc",
+        "name": "AMC HD",
+        "slug": "amc-balkans",
+        "aliases": [
+          "AMC Balkan",
+          "AMC"
+        ]
+      },
+      {
+        "code": "viasat_epic_drama",
+        "name": "Epic Drama HD",
+        "slug": "epic-drama",
+        "aliases": [
+          "Epic Drama"
+        ]
+      },
+      {
+        "code": "pink_premium_hd",
+        "name": "Pink Premium HD",
+        "slug": "pink-premium",
+        "aliases": [
+          "Pink Premium"
+        ]
+      },
+      {
+        "code": "pink_action",
+        "name": "Pink Action",
+        "slug": "pink-action",
+        "aliases": []
+      },
+      {
+        "code": "pink_film",
+        "name": "Pink Film",
+        "slug": "pink-film",
+        "aliases": []
+      },
+      {
+        "code": "pink_movies",
+        "name": "Pink Movies",
+        "slug": "pink-movies",
+        "aliases": []
+      },
+      {
+        "code": "pink_romance",
+        "name": "Pink Romance",
+        "slug": "pink-romance",
+        "aliases": []
+      },
+      {
+        "code": "pink_horror",
+        "name": "Pink Horror",
+        "slug": "pink-horror",
+        "aliases": []
+      },
+      {
+        "code": "pink_thriller",
+        "name": "Pink Thriller",
+        "slug": "pink-thriller",
+        "aliases": []
+      },
+      {
+        "code": "pink_crime_&_mystery",
+        "name": "Pink Crime & Mystery",
+        "slug": "pink-crime-mystery",
+        "aliases": []
+      },
+      {
+        "code": "pink_classic",
+        "name": "Pink Classic",
+        "slug": "pink-classic",
+        "aliases": []
+      },
+      {
+        "code": "pink_western",
+        "name": "Pink Western",
+        "slug": "pink-western",
+        "aliases": []
+      },
+      {
+        "code": "pink_world_cinema",
+        "name": "Pink World Cinema",
+        "slug": "pink-world-cinema",
+        "aliases": []
+      },
+      {
+        "code": "pink_sci-fi_&_fantasy",
+        "name": "Pink Sci-Fi & Fantasy",
+        "slug": "pink-sci-fi-fantasy",
+        "aliases": [
+          "Pink Sci-Fi and Fantasy"
+        ]
+      },
+      {
+        "code": "pink_comedy",
+        "name": "Pink Comedy",
+        "slug": "pink-comedy",
+        "aliases": []
+      },
+      {
+        "code": "pink_family",
+        "name": "Pink Family",
+        "slug": "pink-family",
+        "aliases": []
+      },
+      {
+        "code": "pink_world",
+        "name": "Pink World",
+        "slug": "pink-world",
+        "aliases": []
+      }
+    ]
+  }
+}
