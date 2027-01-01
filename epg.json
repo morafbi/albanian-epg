@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "https://ontv.al",
   "timezone": "UTC",
-  "generated_at": "2027-01-01T11:08:55+00:00",
-  "generated_at_unix": 1798801735,
+  "generated_at": "2027-01-01T18:53:21+00:00",
+  "generated_at_unix": 1798829601,
   "channels": [
     {
       "id": "3-plus",
@@ -1069,13 +1069,13 @@
         },
         {
           "start": 1798764000,
-          "end": 1798769760,
+          "end": 1798769700,
           "title": "Mutiny",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/mutiny"
         },
         {
-          "start": 1798769760,
+          "start": 1798769700,
           "end": 1798776000,
           "title": "Runner",
           "year": 2026,
@@ -1090,27 +1090,27 @@
         },
         {
           "start": 1798786800,
-          "end": 1798792800,
+          "end": 1798792740,
           "title": "The Mongoose",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/the-mongoose"
         },
         {
-          "start": 1798792800,
-          "end": 1798798800,
+          "start": 1798792740,
+          "end": 1798798740,
           "title": "Runner",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/runner"
         },
         {
-          "start": 1798798800,
-          "end": 1798804800,
+          "start": 1798798740,
+          "end": 1798804740,
           "title": "Minions & Monsters",
           "year": 2026,
           "url": "https://ontv.al/epg/gold-hd/minions-monsters"
         },
         {
-          "start": 1798804800,
+          "start": 1798804740,
           "end": 1798810800,
           "title": "Mutiny",
           "year": 2026,
