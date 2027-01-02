@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "OnTV Albania English listings (DigitAlb, Eutelsat 16E) + Sky Italia (Hotbird 13E), Movistar+ (Hispasat 30W), MEO Portugal (Hispasat 30W), Telemach/TotalTV (Eutelsat 16E), Freeview UK Film4/wedoMovies (Hotbird 13E) - English, Teleman.pl Polish bouquet (Hotbird 13E)",
   "timezone": "UTC",
-  "generated_at": "2027-01-02T00:33:39+00:00",
-  "generated_at_unix": 1798850019,
+  "generated_at": "2027-01-02T07:15:03+00:00",
+  "generated_at_unix": 1798874103,
   "sources": {
     "ontv": {
       "label": "OnTV Albania (Eutelsat 16E) - English / DigitAlb",
@@ -7040,7 +7040,7 @@
           "end": 1798926600,
           "title": "Project Power",
           "year": 2020,
-          "url": null
+          "url": "https://ontv.al/epg/film-aksion/project-power"
         },
         {
           "start": 1798926600,
@@ -7343,7 +7343,7 @@
           "end": 1798930680,
           "title": "The Long Game",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/film-drame/the-long-game"
         },
         {
           "start": 1798930680,
@@ -7458,7 +7458,7 @@
           "end": 1798930680,
           "title": "The Long Game",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/film-drame/the-long-game"
         },
         {
           "start": 1798930680,
@@ -7758,13 +7758,13 @@
         },
         {
           "start": 1798909800,
-          "end": 1798916400,
+          "end": 1798916340,
           "title": "Back in Action",
           "year": 2025,
           "url": null
         },
         {
-          "start": 1798916400,
+          "start": 1798916340,
           "end": 1798921800,
           "title": "Johnny English",
           "year": 2003,
@@ -7772,14 +7772,14 @@
         },
         {
           "start": 1798921800,
-          "end": 1798927200,
+          "end": 1798927140,
           "title": "Come può uno scoglio",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798927200,
-          "end": 1798932900,
+          "start": 1798927140,
+          "end": 1798932840,
           "title": "The Hustle",
           "year": 2019,
           "url": null
@@ -7873,13 +7873,13 @@
         },
         {
           "start": 1798909800,
-          "end": 1798916400,
+          "end": 1798916340,
           "title": "Back in Action",
           "year": 2025,
           "url": null
         },
         {
-          "start": 1798916400,
+          "start": 1798916340,
           "end": 1798921800,
           "title": "Johnny English",
           "year": 2003,
@@ -7887,14 +7887,14 @@
         },
         {
           "start": 1798921800,
-          "end": 1798927200,
+          "end": 1798927140,
           "title": "Come può uno scoglio",
           "year": 2023,
           "url": null
         },
         {
-          "start": 1798927200,
-          "end": 1798932900,
+          "start": 1798927140,
+          "end": 1798932840,
           "title": "The Hustle",
           "year": 2019,
           "url": null
@@ -7910,13 +7910,6 @@
       "source_key": "ontv",
       "programmes": [
         {
-          "start": 1798840140,
-          "end": 1798848000,
-          "title": "The Equalizer",
-          "year": 2014,
-          "url": null
-        },
-        {
           "start": 1798848000,
           "end": 1798854000,
           "title": "Underworld: Evolution Aka Underworld 2",
@@ -7925,20 +7918,20 @@
         },
         {
           "start": 1798854000,
-          "end": 1798860960,
+          "end": 1798860900,
           "title": "End of Watch",
           "year": 2012,
           "url": null
         },
         {
-          "start": 1798860960,
-          "end": 1798867860,
+          "start": 1798860900,
+          "end": 1798867800,
           "title": "The Girl in the Spider’s Web",
           "year": 2018,
           "url": null
         },
         {
-          "start": 1798867860,
+          "start": 1798867800,
           "end": 1798874700,
           "title": "The Brothers Grimm",
           "year": 2005,
@@ -7967,13 +7960,13 @@
         },
         {
           "start": 1798894200,
-          "end": 1798901160,
+          "end": 1798901100,
           "title": "The Day After Tomorrow",
           "year": 2004,
           "url": null
         },
         {
-          "start": 1798901160,
+          "start": 1798901100,
           "end": 1798908000,
           "title": "The Mothman Prophecies",
           "year": 2002,
@@ -7981,13 +7974,13 @@
         },
         {
           "start": 1798908000,
-          "end": 1798913700,
+          "end": 1798913640,
           "title": "57 Seconds",
           "year": 2023,
           "url": "https://ontv.al/epg/film-thriller/57-seconds"
         },
         {
-          "start": 1798913700,
+          "start": 1798913640,
           "end": 1798920600,
           "title": "The Lincoln Lawyer",
           "year": 2011,
@@ -7995,13 +7988,13 @@
         },
         {
           "start": 1798920600,
-          "end": 1798926060,
+          "end": 1798926000,
           "title": "Beast",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/film-thriller/beast"
         },
         {
-          "start": 1798926060,
+          "start": 1798926000,
           "end": 1798932900,
           "title": "The Equalizer 2",
           "year": 2018,
@@ -8018,13 +8011,6 @@
       "source_key": "ontv",
       "programmes": [
         {
-          "start": 1798840140,
-          "end": 1798848000,
-          "title": "The Equalizer",
-          "year": 2014,
-          "url": null
-        },
-        {
           "start": 1798848000,
           "end": 1798854000,
           "title": "Underworld: Evolution Aka Underworld 2",
@@ -8033,20 +8019,20 @@
         },
         {
           "start": 1798854000,
-          "end": 1798860960,
+          "end": 1798860900,
           "title": "End of Watch",
           "year": 2012,
           "url": null
         },
         {
-          "start": 1798860960,
-          "end": 1798867860,
+          "start": 1798860900,
+          "end": 1798867800,
           "title": "The Girl in the Spider’s Web",
           "year": 2018,
           "url": null
         },
         {
-          "start": 1798867860,
+          "start": 1798867800,
           "end": 1798874700,
           "title": "The Brothers Grimm",
           "year": 2005,
@@ -8075,13 +8061,13 @@
         },
         {
           "start": 1798894200,
-          "end": 1798901160,
+          "end": 1798901100,
           "title": "The Day After Tomorrow",
           "year": 2004,
           "url": null
         },
         {
-          "start": 1798901160,
+          "start": 1798901100,
           "end": 1798908000,
           "title": "The Mothman Prophecies",
           "year": 2002,
@@ -8089,13 +8075,13 @@
         },
         {
           "start": 1798908000,
-          "end": 1798913700,
+          "end": 1798913640,
           "title": "57 Seconds",
           "year": 2023,
           "url": "https://ontv.al/epg/film-thriller/57-seconds"
         },
         {
-          "start": 1798913700,
+          "start": 1798913640,
           "end": 1798920600,
           "title": "The Lincoln Lawyer",
           "year": 2011,
@@ -8103,13 +8089,13 @@
         },
         {
           "start": 1798920600,
-          "end": 1798926060,
+          "end": 1798926000,
           "title": "Beast",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/film-thriller/beast"
         },
         {
-          "start": 1798926060,
+          "start": 1798926000,
           "end": 1798932900,
           "title": "The Equalizer 2",
           "year": 2018,
@@ -12059,13 +12045,13 @@
         },
         {
           "start": 1798894500,
-          "end": 1798900440,
+          "end": 1798900500,
           "title": "Easy A",
           "year": 2010,
           "url": null
         },
         {
-          "start": 1798900440,
+          "start": 1798900500,
           "end": 1798906200,
           "title": "Take Cover",
           "year": 2024,
@@ -12174,13 +12160,13 @@
         },
         {
           "start": 1798894500,
-          "end": 1798900440,
+          "end": 1798900500,
           "title": "Easy A",
           "year": 2010,
           "url": null
         },
         {
-          "start": 1798900440,
+          "start": 1798900500,
           "end": 1798906200,
           "title": "Take Cover",
           "year": 2024,
@@ -18136,14 +18122,14 @@
           "end": 1798873800,
           "title": "The Red Book Ritual",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/the-red-book-ritual"
         },
         {
           "start": 1798873800,
           "end": 1798880400,
           "title": "You Won’t Be Alone",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/you-wont-be-alone"
         },
         {
           "start": 1798880400,
@@ -18157,21 +18143,21 @@
           "end": 1798894860,
           "title": "The Independent",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/the-independent"
         },
         {
           "start": 1798894860,
           "end": 1798900740,
           "title": "Nefarious",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/nefarious"
         },
         {
           "start": 1798900740,
           "end": 1798910280,
           "title": "Blonde",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/blonde"
         },
         {
           "start": 1798910280,
@@ -18237,14 +18223,14 @@
           "end": 1798873800,
           "title": "The Red Book Ritual",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/the-red-book-ritual"
         },
         {
           "start": 1798873800,
           "end": 1798880400,
           "title": "You Won’t Be Alone",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/you-wont-be-alone"
         },
         {
           "start": 1798880400,
@@ -18258,21 +18244,21 @@
           "end": 1798894860,
           "title": "The Independent",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/the-independent"
         },
         {
           "start": 1798894860,
           "end": 1798900740,
           "title": "Nefarious",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/nefarious"
         },
         {
           "start": 1798900740,
           "end": 1798910280,
           "title": "Blonde",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-1/blonde"
         },
         {
           "start": 1798910280,
@@ -18328,20 +18314,20 @@
         },
         {
           "start": 1798861440,
-          "end": 1798867560,
+          "end": 1798867500,
           "title": "Elementos",
           "year": 2023,
           "url": "https://ontv.al/epg/premiere-2/elementos"
         },
         {
-          "start": 1798867560,
-          "end": 1798874520,
+          "start": 1798867500,
+          "end": 1798874460,
           "title": "Smile",
           "year": 2022,
           "url": "https://ontv.al/epg/premiere-2/smile"
         },
         {
-          "start": 1798874520,
+          "start": 1798874460,
           "end": 1798880400,
           "title": "80 for Brady",
           "year": 2023,
@@ -18387,14 +18373,14 @@
           "end": 1798917000,
           "title": "The Red Book Ritual",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/the-red-book-ritual"
         },
         {
           "start": 1798917000,
           "end": 1798923600,
           "title": "You Won’t Be Alone",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/you-wont-be-alone"
         },
         {
           "start": 1798923600,
@@ -18443,20 +18429,20 @@
         },
         {
           "start": 1798861440,
-          "end": 1798867560,
+          "end": 1798867500,
           "title": "Elementos",
           "year": 2023,
           "url": "https://ontv.al/epg/premiere-2/elementos"
         },
         {
-          "start": 1798867560,
-          "end": 1798874520,
+          "start": 1798867500,
+          "end": 1798874460,
           "title": "Smile",
           "year": 2022,
           "url": "https://ontv.al/epg/premiere-2/smile"
         },
         {
-          "start": 1798874520,
+          "start": 1798874460,
           "end": 1798880400,
           "title": "80 for Brady",
           "year": 2023,
@@ -18502,14 +18488,14 @@
           "end": 1798917000,
           "title": "The Red Book Ritual",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/the-red-book-ritual"
         },
         {
           "start": 1798917000,
           "end": 1798923600,
           "title": "You Won’t Be Alone",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-2/you-wont-be-alone"
         },
         {
           "start": 1798923600,
@@ -18610,7 +18596,7 @@
           "end": 1798923600,
           "title": "The Ballad of Songbirds and Snakes",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/the-ballad-of-songbirds-and-snakes"
         },
         {
           "start": 1798923600,
@@ -18711,7 +18697,7 @@
           "end": 1798923600,
           "title": "The Ballad of Songbirds and Snakes",
           "year": 2023,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-3/the-ballad-of-songbirds-and-snakes"
         },
         {
           "start": 1798923600,
@@ -18819,14 +18805,14 @@
           "end": 1798917300,
           "title": "Enola Holmes 2",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/enola-holmes-2"
         },
         {
           "start": 1798917300,
           "end": 1798923600,
           "title": "A Man of Action",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/a-man-of-action"
         },
         {
           "start": 1798923600,
@@ -18934,14 +18920,14 @@
           "end": 1798917300,
           "title": "Enola Holmes 2",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/enola-holmes-2"
         },
         {
           "start": 1798917300,
           "end": 1798923600,
           "title": "A Man of Action",
           "year": 2022,
-          "url": null
+          "url": "https://ontv.al/epg/premiere-4/a-man-of-action"
         },
         {
           "start": 1798923600,
@@ -21956,10 +21942,17 @@
         },
         {
           "start": 1798851300,
+          "end": 1798851600,
+          "title": "Unknown show",
+          "year": 2027,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
+        },
+        {
+          "start": 1798851600,
           "end": 1798853880,
-          "title": "Duenos Del Paraiso",
-          "year": 2015,
-          "url": "https://ontv.al/epg/stinet/duenos-del-paraiso-2"
+          "title": "Unknown show",
+          "year": 2027,
+          "url": "https://ontv.al/epg/stinet/unknown-show"
         },
         {
           "start": 1798853880,
@@ -24619,7 +24612,7 @@
           "end": 1798846500,
           "title": "The Invite",
           "year": 2026,
-          "url": "https://ontv.al/epg/tring-super-hd/the-invite"
+          "url": null
         },
         {
           "start": 1798846500,
@@ -24720,7 +24713,7 @@
           "end": 1798846500,
           "title": "The Invite",
           "year": 2026,
-          "url": "https://ontv.al/epg/tring-super-hd/the-invite"
+          "url": null
         },
         {
           "start": 1798846500,
@@ -38809,17 +38802,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798870500,
+          "end": 1798878300,
           "title": "W pamięci",
           "year": 2023,
           "url": "https://www.teleman.pl/tv/W-Pamieci-2600359"
-        },
-        {
-          "start": 1798870500,
-          "end": 1798878300,
-          "title": "Kiler",
-          "year": 1997,
-          "url": "https://www.teleman.pl/tv/Kiler-708394"
         },
         {
           "start": 1798878300,
@@ -39043,17 +39029,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798870500,
+          "end": 1798878300,
           "title": "W pamięci",
           "year": 2023,
           "url": "https://www.teleman.pl/tv/W-Pamieci-2600359"
-        },
-        {
-          "start": 1798870500,
-          "end": 1798878300,
-          "title": "Kiler",
-          "year": 1997,
-          "url": "https://www.teleman.pl/tv/Kiler-708394"
         },
         {
           "start": 1798878300,
@@ -39270,17 +39249,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872600,
+          "end": 1798879200,
           "title": "Global Meltdown",
           "year": 2017,
           "url": "https://www.teleman.pl/tv/Globalna-Zaglada-1742736"
-        },
-        {
-          "start": 1798872600,
-          "end": 1798879200,
-          "title": "The Curse of King Tut's Tomb",
-          "year": 2006,
-          "url": "https://www.teleman.pl/tv/Klatwa-Tutenchamona-1-676934"
         },
         {
           "start": 1798879200,
@@ -39483,17 +39455,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872600,
+          "end": 1798879200,
           "title": "Global Meltdown",
           "year": 2017,
           "url": "https://www.teleman.pl/tv/Globalna-Zaglada-1742736"
-        },
-        {
-          "start": 1798872600,
-          "end": 1798879200,
-          "title": "The Curse of King Tut's Tomb",
-          "year": 2006,
-          "url": "https://www.teleman.pl/tv/Klatwa-Tutenchamona-1-676934"
         },
         {
           "start": 1798879200,
@@ -39703,17 +39668,10 @@
         },
         {
           "start": 1798866300,
-          "end": 1798873200,
+          "end": 1798880100,
           "title": "Persona non grata",
           "year": 2005,
           "url": "https://www.teleman.pl/tv/Persona-Non-Grata-805961"
-        },
-        {
-          "start": 1798873200,
-          "end": 1798880100,
-          "title": "Statyści",
-          "year": 2006,
-          "url": "https://www.teleman.pl/tv/Statysci-805577"
         },
         {
           "start": 1798880100,
@@ -39951,17 +39909,10 @@
         },
         {
           "start": 1798866300,
-          "end": 1798873200,
+          "end": 1798880100,
           "title": "Persona non grata",
           "year": 2005,
           "url": "https://www.teleman.pl/tv/Persona-Non-Grata-805961"
-        },
-        {
-          "start": 1798873200,
-          "end": 1798880100,
-          "title": "Statyści",
-          "year": 2006,
-          "url": "https://www.teleman.pl/tv/Statysci-805577"
         },
         {
           "start": 1798880100,
@@ -40625,17 +40576,10 @@
         },
         {
           "start": 1798872300,
-          "end": 1798873500,
+          "end": 1798879800,
           "title": "Hafekasi",
           "year": 2023,
           "url": "https://www.teleman.pl/tv/Hafekasi-2595595"
-        },
-        {
-          "start": 1798873500,
-          "end": 1798879800,
-          "title": "Talladega Nights: The Ballad of Ricky Bobby",
-          "year": 2006,
-          "url": "https://www.teleman.pl/tv/Ricky-Bobby-Demon-Predkosci-282257"
         },
         {
           "start": 1798879800,
@@ -40831,17 +40775,10 @@
         },
         {
           "start": 1798872300,
-          "end": 1798873500,
+          "end": 1798879800,
           "title": "Hafekasi",
           "year": 2023,
           "url": "https://www.teleman.pl/tv/Hafekasi-2595595"
-        },
-        {
-          "start": 1798873500,
-          "end": 1798879800,
-          "title": "Talladega Nights: The Ballad of Ricky Bobby",
-          "year": 2006,
-          "url": "https://www.teleman.pl/tv/Ricky-Bobby-Demon-Predkosci-282257"
         },
         {
           "start": 1798879800,
@@ -41030,17 +40967,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872300,
+          "end": 1798878600,
           "title": "Il Rapimento Di Arabella",
           "year": 2025,
           "url": "https://www.teleman.pl/tv/Porwanie-Arabelli-2678770"
-        },
-        {
-          "start": 1798872300,
-          "end": 1798878600,
-          "title": "Aloha",
-          "year": 2015,
-          "url": "https://www.teleman.pl/tv/Witamy-Na-Hawajach-2015246"
         },
         {
           "start": 1798878600,
@@ -41236,17 +41166,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872300,
+          "end": 1798878600,
           "title": "Il Rapimento Di Arabella",
           "year": 2025,
           "url": "https://www.teleman.pl/tv/Porwanie-Arabelli-2678770"
-        },
-        {
-          "start": 1798872300,
-          "end": 1798878600,
-          "title": "Aloha",
-          "year": 2015,
-          "url": "https://www.teleman.pl/tv/Witamy-Na-Hawajach-2015246"
         },
         {
           "start": 1798878600,
@@ -41449,17 +41372,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798872600,
+          "end": 1798875600,
           "title": "Murdoch Mysteries: Tow Tags",
           "year": null,
           "url": "https://www.teleman.pl/tv/Detektyw-Murdoch-19-Holowanie-12-2671390"
-        },
-        {
-          "start": 1798872600,
-          "end": 1798875600,
-          "title": "Murdoch Mysteries: Murdoch in Hogtown",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Detektyw-Murdoch-19-Murdoch-w-Przetworni-Miesa-13-2672881"
         },
         {
           "start": 1798875600,
@@ -41809,17 +41725,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798872600,
+          "end": 1798875600,
           "title": "Murdoch Mysteries: Tow Tags",
           "year": null,
           "url": "https://www.teleman.pl/tv/Detektyw-Murdoch-19-Holowanie-12-2671390"
-        },
-        {
-          "start": 1798872600,
-          "end": 1798875600,
-          "title": "Murdoch Mysteries: Murdoch in Hogtown",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Detektyw-Murdoch-19-Murdoch-w-Przetworni-Miesa-13-2672881"
         },
         {
           "start": 1798875600,
@@ -42476,17 +42385,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798870500,
+          "end": 1798876200,
           "title": "The Fast and the Furious",
           "year": 1954,
           "url": "https://www.teleman.pl/tv/Szybcy-i-Wsciekli-2655793"
-        },
-        {
-          "start": 1798870500,
-          "end": 1798876200,
-          "title": "Padre",
-          "year": 2016,
-          "url": "https://www.teleman.pl/tv/Ojciec-1700743"
         },
         {
           "start": 1798876200,
@@ -42745,17 +42647,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798870500,
+          "end": 1798876200,
           "title": "The Fast and the Furious",
           "year": 1954,
           "url": "https://www.teleman.pl/tv/Szybcy-i-Wsciekli-2655793"
-        },
-        {
-          "start": 1798870500,
-          "end": 1798876200,
-          "title": "Padre",
-          "year": 2016,
-          "url": "https://www.teleman.pl/tv/Ojciec-1700743"
         },
         {
           "start": 1798876200,
@@ -43014,17 +42909,10 @@
       "programmes": [
         {
           "start": 1798866600,
-          "end": 1798869900,
+          "end": 1798875600,
           "title": "Bonanza: San Francisco (4)",
           "year": null,
           "url": "https://www.teleman.pl/tv/Bonanza-San-Francisco-4-1625137"
-        },
-        {
-          "start": 1798869900,
-          "end": 1798875600,
-          "title": "Certifiably Jonathan",
-          "year": 2007,
-          "url": "https://www.teleman.pl/tv/Cala-Prawda-o-Jonathanie-864212"
         },
         {
           "start": 1798875600,
@@ -43234,17 +43122,10 @@
       "programmes": [
         {
           "start": 1798866600,
-          "end": 1798869900,
+          "end": 1798875600,
           "title": "Bonanza: San Francisco (4)",
           "year": null,
           "url": "https://www.teleman.pl/tv/Bonanza-San-Francisco-4-1625137"
-        },
-        {
-          "start": 1798869900,
-          "end": 1798875600,
-          "title": "Certifiably Jonathan",
-          "year": 2007,
-          "url": "https://www.teleman.pl/tv/Cala-Prawda-o-Jonathanie-864212"
         },
         {
           "start": 1798875600,
@@ -43454,17 +43335,10 @@
       "programmes": [
         {
           "start": 1798867500,
-          "end": 1798873200,
+          "end": 1798879800,
           "title": "Carnage",
           "year": 2011,
           "url": "https://www.teleman.pl/tv/Rzez-860113"
-        },
-        {
-          "start": 1798873200,
-          "end": 1798879800,
-          "title": "Snuf de hond en de jacht op vliegende Volckert",
-          "year": 2008,
-          "url": "https://www.teleman.pl/tv/Sniff-i-Duch-z-Bagien-1425335"
         },
         {
           "start": 1798879800,
@@ -43758,17 +43632,10 @@
       "programmes": [
         {
           "start": 1798867500,
-          "end": 1798873200,
+          "end": 1798879800,
           "title": "Carnage",
           "year": 2011,
           "url": "https://www.teleman.pl/tv/Rzez-860113"
-        },
-        {
-          "start": 1798873200,
-          "end": 1798879800,
-          "title": "Snuf de hond en de jacht op vliegende Volckert",
-          "year": 2008,
-          "url": "https://www.teleman.pl/tv/Sniff-i-Duch-z-Bagien-1425335"
         },
         {
           "start": 1798879800,
@@ -44062,17 +43929,10 @@
       "programmes": [
         {
           "start": 1798866300,
-          "end": 1798872300,
+          "end": 1798877700,
           "title": "La sonrisa verdadera",
           "year": 2015,
           "url": "https://www.teleman.pl/tv/Prawdziwy-Usmiech-1661016"
-        },
-        {
-          "start": 1798872300,
-          "end": 1798877700,
-          "title": "The Little Mermaid",
-          "year": 2018,
-          "url": "https://www.teleman.pl/tv/Mala-Syrenka-2024555"
         },
         {
           "start": 1798877700,
@@ -44254,17 +44114,10 @@
       "programmes": [
         {
           "start": 1798866300,
-          "end": 1798872300,
+          "end": 1798877700,
           "title": "La sonrisa verdadera",
           "year": 2015,
           "url": "https://www.teleman.pl/tv/Prawdziwy-Usmiech-1661016"
-        },
-        {
-          "start": 1798872300,
-          "end": 1798877700,
-          "title": "The Little Mermaid",
-          "year": 2018,
-          "url": "https://www.teleman.pl/tv/Mala-Syrenka-2024555"
         },
         {
           "start": 1798877700,
@@ -44445,13 +44298,6 @@
       "source_key": "teleman-pl",
       "programmes": [
         {
-          "start": 1798866000,
-          "end": 1798875300,
-          "title": "Che: Part One",
-          "year": 2008,
-          "url": "https://www.teleman.pl/tv/Che-Rewolucja-677066"
-        },
-        {
           "start": 1798875300,
           "end": 1798881600,
           "title": "Mack & Rita",
@@ -44622,13 +44468,6 @@
       "bouquet": "Polish bouquet (Teleman.pl)",
       "source_key": "teleman-pl",
       "programmes": [
-        {
-          "start": 1798866000,
-          "end": 1798875300,
-          "title": "Che: Part One",
-          "year": 2008,
-          "url": "https://www.teleman.pl/tv/Che-Rewolucja-677066"
-        },
         {
           "start": 1798875300,
           "end": 1798881600,
@@ -44823,17 +44662,10 @@
         },
         {
           "start": 1798867800,
-          "end": 1798868400,
+          "end": 1798874700,
           "title": "Zoom In (209)",
           "year": null,
           "url": "https://www.teleman.pl/tv/Zoom-In-209-2604388"
-        },
-        {
-          "start": 1798868400,
-          "end": 1798874700,
-          "title": "Gentle Ben",
-          "year": 2002,
-          "url": "https://www.teleman.pl/tv/Groza-w-Gorach-555231"
         },
         {
           "start": 1798874700,
@@ -45043,17 +44875,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872000,
+          "end": 1798878900,
           "title": "Merv",
           "year": 2025,
           "url": "https://www.teleman.pl/tv/Merv-2690278"
-        },
-        {
-          "start": 1798872000,
-          "end": 1798878900,
-          "title": "Materialists",
-          "year": 2025,
-          "url": "https://www.teleman.pl/tv/Materialisci-2658275"
         },
         {
           "start": 1798878900,
@@ -45249,17 +45074,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872000,
+          "end": 1798878900,
           "title": "Merv",
           "year": 2025,
           "url": "https://www.teleman.pl/tv/Merv-2690278"
-        },
-        {
-          "start": 1798872000,
-          "end": 1798878900,
-          "title": "Materialists",
-          "year": 2025,
-          "url": "https://www.teleman.pl/tv/Materialisci-2658275"
         },
         {
           "start": 1798878900,
@@ -45455,17 +45273,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872000,
+          "end": 1798878300,
           "title": "The Wild Robot",
           "year": 2024,
           "url": "https://www.teleman.pl/tv/Dziki-Robot-2646679"
-        },
-        {
-          "start": 1798872000,
-          "end": 1798878300,
-          "title": "Supergirl",
-          "year": 2026,
-          "url": "https://www.teleman.pl/tv/Supergirl-2675231"
         },
         {
           "start": 1798878300,
@@ -45815,17 +45626,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872000,
+          "end": 1798878300,
           "title": "The Wild Robot",
           "year": 2024,
           "url": "https://www.teleman.pl/tv/Dziki-Robot-2646679"
-        },
-        {
-          "start": 1798872000,
-          "end": 1798878300,
-          "title": "Supergirl",
-          "year": 2026,
-          "url": "https://www.teleman.pl/tv/Supergirl-2675231"
         },
         {
           "start": 1798878300,
@@ -46175,17 +45979,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872900,
+          "end": 1798879200,
           "title": "The Social Network",
           "year": 2010,
           "url": "https://www.teleman.pl/tv/The-Social-Network-751306"
-        },
-        {
-          "start": 1798872900,
-          "end": 1798879200,
-          "title": "Guess Who",
-          "year": 2005,
-          "url": "https://www.teleman.pl/tv/Zgadnij-Kto-367867"
         },
         {
           "start": 1798879200,
@@ -46374,17 +46171,10 @@
       "programmes": [
         {
           "start": 1798866000,
-          "end": 1798872900,
+          "end": 1798879200,
           "title": "The Social Network",
           "year": 2010,
           "url": "https://www.teleman.pl/tv/The-Social-Network-751306"
-        },
-        {
-          "start": 1798872900,
-          "end": 1798879200,
-          "title": "Guess Who",
-          "year": 2005,
-          "url": "https://www.teleman.pl/tv/Zgadnij-Kto-367867"
         },
         {
           "start": 1798879200,
@@ -46950,17 +46740,10 @@
         },
         {
           "start": 1798872600,
-          "end": 1798873800,
+          "end": 1798875600,
           "title": "Polska Kronika Filmowa: Rok 1969",
           "year": null,
           "url": "https://www.teleman.pl/tv/Polska-Kronika-Filmowa-Rok-1969-2676351"
-        },
-        {
-          "start": 1798873800,
-          "end": 1798875600,
-          "title": "Ranking naj polskiego kina (3)",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Ranking-Naj-Polskiego-Kina-3-2450783"
         },
         {
           "start": 1798875600,
@@ -47205,17 +46988,10 @@
         },
         {
           "start": 1798872600,
-          "end": 1798873800,
+          "end": 1798875600,
           "title": "Polska Kronika Filmowa: Rok 1969",
           "year": null,
           "url": "https://www.teleman.pl/tv/Polska-Kronika-Filmowa-Rok-1969-2676351"
-        },
-        {
-          "start": 1798873800,
-          "end": 1798875600,
-          "title": "Ranking naj polskiego kina (3)",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Ranking-Naj-Polskiego-Kina-3-2450783"
         },
         {
           "start": 1798875600,
@@ -47446,17 +47222,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798872900,
+          "end": 1798876200,
           "title": "Walker, Texas Ranger: Line of Fire",
           "year": null,
           "url": "https://www.teleman.pl/tv/Straznik-Teksasu-Na-Linii-Ognia-3-2667380"
-        },
-        {
-          "start": 1798872900,
-          "end": 1798876200,
-          "title": "Walker, Texas Ranger: Silk Dreams",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Straznik-Teksasu-Jedwabne-Sny-4-2667842"
         },
         {
           "start": 1798876200,
@@ -47666,17 +47435,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798872900,
+          "end": 1798876200,
           "title": "Walker, Texas Ranger: Line of Fire",
           "year": null,
           "url": "https://www.teleman.pl/tv/Straznik-Teksasu-Na-Linii-Ognia-3-2667380"
-        },
-        {
-          "start": 1798872900,
-          "end": 1798876200,
-          "title": "Walker, Texas Ranger: Silk Dreams",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Straznik-Teksasu-Jedwabne-Sny-4-2667842"
         },
         {
           "start": 1798876200,
@@ -48332,13 +48094,6 @@
       "source_key": "teleman-pl",
       "programmes": [
         {
-          "start": 1798866000,
-          "end": 1798874400,
-          "title": "The Twilight Saga: Eclipse",
-          "year": 2010,
-          "url": "https://www.teleman.pl/tv/Saga-Zmierzch-Zacmienie-796187"
-        },
-        {
           "start": 1798874400,
           "end": 1798883400,
           "title": "Mr. & Mrs. Smith",
@@ -48474,13 +48229,6 @@
       "bouquet": "Polish bouquet (Teleman.pl)",
       "source_key": "teleman-pl",
       "programmes": [
-        {
-          "start": 1798866000,
-          "end": 1798874400,
-          "title": "The Twilight Saga: Eclipse",
-          "year": 2010,
-          "url": "https://www.teleman.pl/tv/Saga-Zmierzch-Zacmienie-796187"
-        },
         {
           "start": 1798874400,
           "end": 1798883400,
@@ -48619,17 +48367,10 @@
       "programmes": [
         {
           "start": 1798866300,
-          "end": 1798873200,
+          "end": 1798874100,
           "title": "Twoja Twarz Brzmi Znajomo (221)",
           "year": null,
           "url": "https://www.teleman.pl/tv/Twoja-Twarz-Brzmi-Znajomo-221-2591968"
-        },
-        {
-          "start": 1798873200,
-          "end": 1798874100,
-          "title": "The Madagascar Penguins in a Christmas Caper",
-          "year": 2005,
-          "url": "https://www.teleman.pl/tv/Pingwiny-z-Madagaskaru-Misja-Swiateczna-1558083"
         },
         {
           "start": 1798874100,
@@ -48853,17 +48594,10 @@
       "programmes": [
         {
           "start": 1798866300,
-          "end": 1798873200,
+          "end": 1798874100,
           "title": "Twoja Twarz Brzmi Znajomo (221)",
           "year": null,
           "url": "https://www.teleman.pl/tv/Twoja-Twarz-Brzmi-Znajomo-221-2591968"
-        },
-        {
-          "start": 1798873200,
-          "end": 1798874100,
-          "title": "The Madagascar Penguins in a Christmas Caper",
-          "year": 2005,
-          "url": "https://www.teleman.pl/tv/Pingwiny-z-Madagaskaru-Misja-Swiateczna-1558083"
         },
         {
           "start": 1798874100,
@@ -49094,17 +48828,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798873200,
+          "end": 1798876500,
           "title": "Tatuśkowie (17)",
           "year": null,
           "url": "https://www.teleman.pl/tv/Tatuskowie-17-2197733"
-        },
-        {
-          "start": 1798873200,
-          "end": 1798876500,
-          "title": "Hotel 52 3 (28)",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Hotel-52-3-28-1003481"
         },
         {
           "start": 1798876500,
@@ -49426,17 +49153,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798873200,
+          "end": 1798876500,
           "title": "Tatuśkowie (17)",
           "year": null,
           "url": "https://www.teleman.pl/tv/Tatuskowie-17-2197733"
-        },
-        {
-          "start": 1798873200,
-          "end": 1798876500,
-          "title": "Hotel 52 3 (28)",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Hotel-52-3-28-1003481"
         },
         {
           "start": 1798876500,
@@ -49794,7 +49514,7 @@
         {
           "start": 1798892700,
           "end": 1798893000,
-          "title": "Gli Imperdibili",
+          "title": "Stag. 2027 - Gli Imperdibili",
           "year": null,
           "url": "https://guidatv.sky.it/programmi-tv/intrattenimento/gli-imperdibili/c3bccedb-1308-4587-bc4c-7f2e892f36eb"
         },
@@ -49979,7 +49699,7 @@
         {
           "start": 1798892700,
           "end": 1798893000,
-          "title": "Gli Imperdibili",
+          "title": "Stag. 2027 - Gli Imperdibili",
           "year": null,
           "url": "https://guidatv.sky.it/programmi-tv/intrattenimento/gli-imperdibili/c3bccedb-1308-4587-bc4c-7f2e892f36eb"
         },
@@ -50119,13 +49839,6 @@
       "bouquet": "Polish bouquet (Teleman.pl)",
       "source_key": "teleman-pl",
       "programmes": [
-        {
-          "start": 1798872300,
-          "end": 1798879200,
-          "title": "Bella vita",
-          "year": 2010,
-          "url": "https://www.teleman.pl/tv/Bella-Vita-1475574"
-        },
         {
           "start": 1798879200,
           "end": 1798885800,
@@ -50353,13 +50066,6 @@
       "bouquet": "Polish bouquet (Teleman.pl)",
       "source_key": "teleman-pl",
       "programmes": [
-        {
-          "start": 1798872300,
-          "end": 1798879200,
-          "title": "Bella vita",
-          "year": 2010,
-          "url": "https://www.teleman.pl/tv/Bella-Vita-1475574"
-        },
         {
           "start": 1798879200,
           "end": 1798885800,
@@ -50596,17 +50302,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798872900,
+          "end": 1798876500,
           "title": "The Adventures of Merlin: The Darkest Hour: Part 1",
           "year": null,
           "url": "https://www.teleman.pl/tv/Przygody-Merlina-4-Najciemniejsza-Godzina-Czesc-1-1-1997469"
-        },
-        {
-          "start": 1798872900,
-          "end": 1798876500,
-          "title": "The Adventures of Merlin: The Darkest Hour: Part Two",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Przygody-Merlina-4-Najciemniejsza-Godzina-Czesc-2-2-1997470"
         },
         {
           "start": 1798876500,
@@ -50830,17 +50529,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798872900,
+          "end": 1798876500,
           "title": "The Adventures of Merlin: The Darkest Hour: Part 1",
           "year": null,
           "url": "https://www.teleman.pl/tv/Przygody-Merlina-4-Najciemniejsza-Godzina-Czesc-1-1-1997469"
-        },
-        {
-          "start": 1798872900,
-          "end": 1798876500,
-          "title": "The Adventures of Merlin: The Darkest Hour: Part Two",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Przygody-Merlina-4-Najciemniejsza-Godzina-Czesc-2-2-1997470"
         },
         {
           "start": 1798876500,
@@ -55795,17 +55487,10 @@
         },
         {
           "start": 1798869600,
-          "end": 1798873200,
+          "end": 1798876500,
           "title": "Rex: A Cop's Best Friend: Notte in bianco",
           "year": null,
           "url": "https://www.teleman.pl/tv/Komisarz-Rex-14-Biala-Noc-8-2090057"
-        },
-        {
-          "start": 1798873200,
-          "end": 1798876500,
-          "title": "Rex: A Cop's Best Friend: A pezzi",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Komisarz-Rex-14-W-Kawalkach-9-2204426"
         },
         {
           "start": 1798876500,
@@ -56064,17 +55749,10 @@
         },
         {
           "start": 1798870500,
-          "end": 1798873800,
+          "end": 1798877400,
           "title": "Przepis na życie (9/13)",
           "year": null,
           "url": "https://www.teleman.pl/tv/Przepis-Na-Zycie-9-13-1040779"
-        },
-        {
-          "start": 1798873800,
-          "end": 1798877400,
-          "title": "Przepis na życie (10/13)",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Przepis-Na-Zycie-10-13-1041361"
         },
         {
           "start": 1798877400,
@@ -56340,17 +56018,10 @@
         },
         {
           "start": 1798870500,
-          "end": 1798873800,
+          "end": 1798877400,
           "title": "Przepis na życie (9/13)",
           "year": null,
           "url": "https://www.teleman.pl/tv/Przepis-Na-Zycie-9-13-1040779"
-        },
-        {
-          "start": 1798873800,
-          "end": 1798877400,
-          "title": "Przepis na życie (10/13)",
-          "year": null,
-          "url": "https://www.teleman.pl/tv/Przepis-Na-Zycie-10-13-1041361"
         },
         {
           "start": 1798877400,
@@ -56602,17 +56273,10 @@
         },
         {
           "start": 1798867500,
-          "end": 1798869300,
+          "end": 1798875000,
           "title": "Miracle Workers: Oregon Trail",
           "year": null,
           "url": "https://www.teleman.pl/tv/Cudotworcy-3-9-2236591"
-        },
-        {
-          "start": 1798869300,
-          "end": 1798875000,
-          "title": "Sophia Grace & Rosie's Royal Adventure",
-          "year": 2014,
-          "url": "https://www.teleman.pl/tv/Sophia-Grace-i-Rosie-Krolewska-Przygoda-1869941"
         },
         {
           "start": 1798875000,
@@ -56836,17 +56500,10 @@
         },
         {
           "start": 1798867500,
-          "end": 1798869300,
+          "end": 1798875000,
           "title": "Miracle Workers: Oregon Trail",
           "year": null,
           "url": "https://www.teleman.pl/tv/Cudotworcy-3-9-2236591"
-        },
-        {
-          "start": 1798869300,
-          "end": 1798875000,
-          "title": "Sophia Grace & Rosie's Royal Adventure",
-          "year": 2014,
-          "url": "https://www.teleman.pl/tv/Sophia-Grace-i-Rosie-Krolewska-Przygoda-1869941"
         },
         {
           "start": 1798875000,
